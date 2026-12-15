@@ -69,7 +69,11 @@ def illustration(c):
 
 root=Path.cwd()
 src=(root/'PROOF.md').read_text()
-pandoc=os.getenv('PANDOC','lib/pypandoc/files/pandoc')
+# Restore Pandoc math from the delimiters needed for GitHub Markdown.
+src=src.replace('\n```math\n','$$\n').replace('\n```\n','\n$$')
+src=src.replace('$`','$').replace('`$','$')
+src=src.replace(r'\lt ','<').replace(r'\gt ','>').replace(r'\\[2pt]',r'\\')
+pandoc=os.getenv('PANDOC','pandoc')
 src=src.replace('<!-- NEW_PAGE -->','ZZZNEWPAGEZZZ')
 r=subprocess.run([pandoc,'-f','markdown','-t','typst','--wrap=none'],input=src,text=True,capture_output=True,check=True)
 if r.stderr:print(r.stderr)

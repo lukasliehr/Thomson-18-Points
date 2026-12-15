@@ -21,6 +21,6 @@ For a direct comparison of all 70 keys, see [cases.tsv](cases.tsv). The [executa
 - [compact.log](compact.log) records the first pass with the spectral bound and the reconstruction of the large trees.
 - [instrumented.log](instrumented.log) records the extra direct replay with compiler checks for signed overflow, invalid shifts and integer division by zero.
 
-The compact and instrumented logs record the core verifier before the repository reorganization. The direct transcript includes the supplementary audits. Reproduce the instrumented check using `WORKERS=10 bash Verification/instrumented.sh` after installing the full witnesses.
+The compact log records the core check before the repository reorganization. The direct and instrumented transcripts include the supplementary audits. Reproduce the instrumented check using `WORKERS=10 bash Verification/instrumented.sh` after installing the full witnesses.
 
 The runs used little-endian Linux, GCC 15.3.0 and Python 3.12.16. Machine-specific working-directory prefixes in the transcripts are replaced by `<checkout>` or `<archive>`. Program output may differ in order, temporary names and timing. Require a zero exit status for a fresh run.
