@@ -1,0 +1,7 @@
+# Tested Python environment for compact reconstruction and direct verification.
+# Direct verification only needs the first two packages.
+python-flint==0.8.0
+gmpy2==2.3.2
+numpy==2.5.5
+scipy==1.18.1
+clarabel==0.11.1

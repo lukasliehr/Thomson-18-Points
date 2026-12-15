@@ -1,0 +1,16 @@
+# Witnesses are distributed as release assets.
+/Witnesses/archive/
+/Witnesses/.download.*
+/Witnesses/downloads/
+# Verification builds in temporary directories.
+__pycache__/
+*.pyc
+*.so
+*.o
+.venv/
+/Certificates/thomson18.*/
+/AnalyticArguments/main.typ
+/AnalyticArguments/body.pdf
+/AnalyticArguments/page*.png
+/AnalyticArguments/sheet*.png
+.DS_Store

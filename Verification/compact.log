@@ -1,0 +1,952 @@
+Reconstructing the factors from the compact witnesses.
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] 0.8.0 2.3.2
+2.5.5 1.18.1
+PASS 12 target lists, 2612771 graph6 records
+N=18  OK  ||grad||<1e-105  E_floor_100=120.0844674474923186430879863802260987762809341873729040434494099583336579326092259505532346126945306232
+k,mu,sigma,L,r=(8, '.0115', '26.2', -2, '.0375')  Gram_radius=865/10000  energy_growth_coefficient>=1e-6
+18 370 48 32 [(4, 2), (5, 8), (6, 8)] 0.20341 0.455824 16 16 18
+PASS 48 exposed edges, 32 triangular facets by Euler and 3-dimensional span
+Height at index 12 strictly between 675147168450299624849663852419670019158890846107568140591326686466757355836231154481285087 and 675147168450299624849663852419670019158890846107568140591326686466757355836231154481285088 in units of 10^-90.
+Height at index 14 strictly between 203410424343164995954981158919754598129978946013988007288443337501338158472157597407654700 and 203410424343164995954981158919754598129978946013988007288443337501338158472157597407654701 in units of 10^-90.
+PASS local solution, energy, graph, pair centers and labelled domains
+penalty 1/5000 lower 120.084467273564365992 loss 0.000000174435634008
+PASS 14 alternatives excluded, candidate localized within 0.0311. Keys 0e399a99f2b52d28 1b152924acd4e4b5 2f33f68ed3409bf4 367007155cd147fa 53584c2eb9183d90 56c29a914f824469 68f50b35c817d8aa 8091261a40bd7dfd 85112485842b6bcb bff08416c0074b8e d0cc1b25ff5c0253 d3b84d608f391623 da41eb247824a37e e8f352b9ca532c08 f58f3c8e7822200e
+PASS local
+N=18: explicit normalized competitor E < 1200844674474923261/10000000000000000 < 2401689349/20000000.
+  With one pair >= 103/125, the energy exceeds U by at least 13522863953/2500000000000.
+Degree 8 minorant, 23 pieces.
+  Excluded [161/200, 103/125] with third point limits 103/125, 103/125 using 78 rectangles.
+Degree 8 minorant, 22 pieces.
+  Excluded [39/50, 161/200] with third point limits 161/200, 161/200 using 77 rectangles.
+Degree 8 minorant, 22 pieces.
+  Excluded [19/25, 39/50] with third point limits 39/50, 39/50 using 107 rectangles.
+Degree 11 minorant, 27 pieces.
+Degree 11 minorant, 27 pieces.
+  Excluded [93/125, 19/25] with third point limits 19/25, 19/25 using 314 rectangles.
+PASS N=18: stationary E <= 2401689349/20000000 forces all pair products below 93/125. 576 rectangles.
+Degree 11 minorant, 28 pieces.
+Degree 11 minorant, 28 pieces.
+  Excluded [-2/25, -342857143/10000000000] with third point limits 37/100, 93/125 using 620 rectangles.
+Degree 11 minorant, 28 pieces.
+Degree 11 minorant, 27 pieces.
+  Excluded [-342857143/10000000000, 57142857/5000000000] with third point limits 37/100, 93/125 using 343 rectangles.
+Degree 11 minorant, 27 pieces.
+Degree 11 minorant, 27 pieces.
+  Excluded [57142857/5000000000, 571428571/10000000000] with third point limits 37/100, 93/125 using 276 rectangles.
+Degree 11 minorant, 27 pieces.
+Degree 11 minorant, 29 pieces.
+  Excluded [571428571/10000000000, 1028571429/10000000000] with third point limits 37/100, 93/125 using 236 rectangles.
+Degree 11 minorant, 29 pieces.
+Degree 11 minorant, 29 pieces.
+  Excluded [1028571429/10000000000, 742857143/5000000000] with third point limits 37/100, 93/125 using 207 rectangles.
+Degree 11 minorant, 29 pieces.
+Degree 11 minorant, 28 pieces.
+  Excluded [742857143/5000000000, 1942857143/10000000000] with third point limits 37/100, 93/125 using 198 rectangles.
+Degree 11 minorant, 28 pieces.
+Degree 11 minorant, 27 pieces.
+  Excluded [1942857143/10000000000, 6/25] with third point limits 37/100, 93/125 using 168 rectangles.
+Degree 11 minorant, 27 pieces.
+Degree 11 minorant, 26 pieces.
+  Excluded [6/25, 2857142857/10000000000] with third point limits 37/100, 93/125 using 163 rectangles.
+Degree 11 minorant, 26 pieces.
+Degree 11 minorant, 26 pieces.
+  Excluded [2857142857/10000000000, 1657142857/5000000000] with third point limits 37/100, 93/125 using 184 rectangles.
+Degree 11 minorant, 26 pieces.
+Degree 11 minorant, 26 pieces.
+  Excluded [1657142857/5000000000, 3771428571/10000000000] with third point limits 37/100, 93/125 using 184 rectangles.
+Degree 11 minorant, 26 pieces.
+Degree 11 minorant, 25 pieces.
+  Excluded [3771428571/10000000000, 4228571429/10000000000] with third point limits 37/100, 93/125 using 171 rectangles.
+Degree 11 minorant, 25 pieces.
+Degree 11 minorant, 28 pieces.
+  Excluded [4228571429/10000000000, 2342857143/5000000000] with third point limits 37/100, 93/125 using 180 rectangles.
+Degree 11 minorant, 28 pieces.
+Degree 11 minorant, 29 pieces.
+  Excluded [2342857143/5000000000, 5142857143/10000000000] with third point limits 37/100, 93/125 using 202 rectangles.
+Degree 11 minorant, 29 pieces.
+Degree 11 minorant, 28 pieces.
+  Excluded [5142857143/10000000000, 14/25] with third point limits 37/100, 93/125 using 338 rectangles.
+PASS N=18: at threshold 37/100, pair products in [-2/25, 14/25] require a common contact. 3470 rectangles.
+(51, 51, 51) 57 15328
+(51, 51, 51) 57 15328
+(51, 51, 51) 57 15328
+(51, 51, 51) 57 15328
+(51, 51, 51) 57 15328
+(51, 51, 51) 57 15328
+(51, 51, 51) 57 15328
+(51, 51, 51) 57 15328
+(51, 51, 51) 57 15328
+(51, 51, 51) 57 15328
+(51, 51, 51) 57 15328
+(51, 51, 51) 57 15328
+(51, 51, 51) 57 15328
+(51, 51, 51) 57 15328
+l1 26016377969239824618607 max 68279770072683393911 physical l1 5776796.367760145
+Checking unmarked triples noneexact-.08.json
+l1 27884808144462885519766 max 63464685169960201476 physical l1 6191671.207847557
+Checking unmarked triples noneexact-.16.json
+l1 26639601352986937043470 max 58814146882252450831 physical l1 5915179.7577843135
+Checking unmarked triples noneexact-.18.json
+l1 18442762915619315415453 max 79658979480541146593 physical l1 4095116.005324709
+Checking unmarked triples exact.35.json
+l1 17875911292574744122281 max 61773647281748704420 physical l1 3969249.660634665
+Checking unmarked triples exact.27.json
+l1 5200005013066201770003 max 16819364508812852848 physical l1 1154633.058734467
+Checking unmarked triples noneexact.60.json
+l1 5123342150408254209173 max 15549070167509269248 physical l1 1137610.4836831612
+Checking unmarked triples noneexact.56.json
+l1 18716041410608224923022 max 61205212836891962190 physical l1 4155796.020779029
+Checking unmarked triples exact.25.json
+l1 17634601966313315532098 max 76556404422485919570 physical l1 3915668.2266202206
+Checking unmarked triples exact.33.json
+l1 27891954427616286676872 max 65873924994139897149 physical l1 6193258.001467036
+Checking unmarked triples noneexact-.14.json
+l1 17369887090301754762583 max 64463727693331281786 physical l1 3856889.7165584546
+Checking unmarked triples exact.29.json
+l1 17437740045825735685307 max 69434048607757466950 physical l1 3871956.099260773
+Checking unmarked triples exact.31.json
+l1 5250962392288498906405 max 15269537425810536422 physical l1 1165947.869871897
+Checking unmarked triples noneexact.58.json
+l1 27910317918210792504987 max 67383846577958993325 physical l1 6197335.515481138
+Checking unmarked triples noneexact-.12.json
+SUCCESS. Nodes 66285 certified 18183 outside 14960 max_depth 30 products 38214962
+Unmarked PASS noneexact-.08.json
+SUCCESS. Nodes 303489 certified 53158 outside 98587 max_depth 32 products 63126046
+Unmarked PASS noneexact.60.json
+SUCCESS. Nodes 137909 certified 23058 outside 45897 max_depth 33 products 41922908
+Unmarked PASS noneexact.56.json
+SUCCESS. Nodes 125499 certified 34690 outside 28060 max_depth 32 products 51311203
+Unmarked PASS noneexact-.14.json
+(51, 51, 51) 57 15328
+SUCCESS. Nodes 85791 certified 23778 outside 19118 max_depth 32 products 44197510
+Unmarked PASS noneexact-.12.json
+SUCCESS. Nodes 184899 certified 51025 outside 41425 max_depth 34 products 60829342
+Unmarked PASS noneexact-.16.json
+(51, 51, 51) 57 15328
+l1 18724088634789032427128 max 80631823009760221946 physical l1 4157582.8634929997
+Checking unmarked triples exact.39.json
+SUCCESS. Nodes 227939 certified 36096 outside 77874 max_depth 35 products 51294847
+Unmarked PASS noneexact.58.json
+(51, 51, 51) 57 15328
+l1 18675607695088060702155 max 81364590305024865677 physical l1 4146817.932390703
+Checking unmarked triples exact12.json
+(51, 51, 51) 57 15328
+l1 17922882381642142600707 max 76215807491332999855 physical l1 3979679.3375495337
+Checking unmarked triples exact.41.json
+SUCCESS. Nodes 316847 certified 85417 outside 73007 max_depth 38 products 74088462
+Unmarked PASS noneexact-.18.json
+l1 17180813488573661680270 max 73407805942306309838 physical l1 3814906.9433609876
+Checking unmarked triples exact.43.json
+(51, 51, 51) 57 15328
+SUCCESS. Nodes 506317 certified 141126 outside 112033 max_depth 40 products 90356464
+Unmarked PASS exact.27.json
+SUCCESS. Nodes 442993 certified 126776 outside 94721 max_depth 41 products 89033406
+Unmarked PASS exact.25.json
+l1 16156821303884836943319 max 69288680307887337307 physical l1 3587535.0032654377
+Checking unmarked triples exact.45.json
+SUCCESS. Nodes 684289 certified 184832 outside 157313 max_depth 38 products 97530834
+Unmarked PASS exact.31.json
+SUCCESS. Nodes 628121 certified 168090 outside 145971 max_depth 36 products 96929186
+Unmarked PASS exact.33.json
+SUCCESS. Nodes 618635 certified 169041 outside 140277 max_depth 38 products 93697032
+Unmarked PASS exact.29.json
+SUCCESS. Nodes 866357 certified 227425 outside 205754 max_depth 40 products 109896150
+Unmarked PASS exact.35.json
+SUCCESS. Nodes 936797 certified 240082 outside 228317 max_depth 38 products 116255456
+Unmarked PASS exact.39.json
+nodes 1000000 products 44524461 depth 40
+SUCCESS. Nodes 945839 certified 245652 outside 227268 max_depth 38 products 115001448
+Unmarked PASS exact12.json
+SUCCESS. Nodes 745319 certified 188509 outside 184151 max_depth 37 products 107981419
+Unmarked PASS exact.41.json
+nodes 1000000 products 117875131 depth 37
+SUCCESS. Nodes 1008613 certified 248141 outside 256166 max_depth 37 products 123952398
+Unmarked PASS exact.43.json
+SUCCESS. Nodes 1902253 certified 453066 outside 498061 max_depth 40 products 165277044
+Unmarked PASS exact.45.json
+degree 51 terms 17280 10536 polynomial seconds 8.044195557944477
+degree 51 terms 17280 10536 polynomial seconds 8.183550472836941
+degree 51 terms 17280 0 polynomial seconds 8.598847844172269
+degree 51 terms 17280 0 polynomial seconds 8.60721664596349
+degree 51 terms 17280 0 polynomial seconds 8.640312377829105
+degree 51 terms 17280 0 polynomial seconds 8.73782509425655
+degree 51 terms 17280 0 polynomial seconds 8.979601049795747
+degree 51 terms 17280 0 polynomial seconds 9.081020708661526
+degree 51 terms 17280 10536 polynomial seconds 9.178354094736278
+degree 51 terms 17280 10536 polynomial seconds 9.683216942939907
+degree 51 terms 17280 10536 polynomial seconds 9.760964572895318
+degree 51 terms 17280 10536 polynomial seconds 9.924423926044255
+scale 46 tensor seconds 10.830176850780845
+scale 46 tensor seconds 11.099066031165421
+scale 46 tensor seconds 11.25864184461534
+degree 51 terms 17280 10536 polynomial seconds 11.244973169174045
+scale 46 tensor seconds 11.2666284609586
+scale 46 tensor seconds 11.303785238880664
+scale 46 tensor seconds 11.306448145769536
+degree 51 terms 17280 10536 polynomial seconds 11.327890978660434
+noneexact.56.json,noneexact.58.json 14/25 29/50 0 1 0 PASS 371 11.4252554718405
+scale 46 tensor seconds 11.424593138042837
+noneexact-.16.json,noneexact-.14.json -4/25 -7/50 0 1 0 PASS 805 11.471641330979764
+noneexact-.12.json,noneexact-.08.json -3/25 -2/25 0 1 0 PASS 1557 11.523838381748646
+noneexact.58.json,noneexact.60.json 29/50 3/5 0 1 0 PASS 513 11.547760215122253
+noneexact.56.json,noneexact.58.json 14/25 29/50 0 -1 0 PASS 371 11.59049625787884
+noneexact-.18.json,noneexact-.16.json -9/50 -4/25 0 1 0 PASS 941 11.766076662112027
+noneexact-.14.json,noneexact-.12.json -7/50 -3/25 0 1 0 PASS 871 11.785060954745859
+noneexact-.16.json,noneexact-.14.json -4/25 -7/50 0 -1 0 PASS 805 11.832448998931795
+scale 46 tensor seconds 11.82940808404237
+noneexact.58.json,noneexact.60.json 29/50 3/5 0 -1 0 PASS 513 11.878200274892151
+noneexact-.18.json,noneexact-.16.json -9/50 -4/25 0 -1 0 PASS 941 12.199694117996842
+noneexact-.14.json,noneexact-.12.json -7/50 -3/25 0 -1 0 PASS 871 12.212913628667593
+noneexact-.12.json,noneexact-.08.json -3/25 -2/25 0 -1 0 PASS 1557 12.267928509041667
+scale 46 tensor seconds 12.64096700400114
+exact.31.json,exact.33.json 31/100 33/100 0 1 0 PASS 3031 12.734317861963063
+exact.25.json,exact.27.json 1/4 27/100 1 1 0 PASS 167 12.767611360643059
+scale 46 tensor seconds 13.095118938013911
+exact.29.json,exact.31.json 29/100 31/100 1 1 0 PASS 79 13.174519198015332
+scale 46 tensor seconds 13.26889464398846
+scale 46 tensor seconds 13.45480920933187
+exact.29.json,exact.31.json 29/100 31/100 0 1 0 PASS 3257 13.531230397056788
+exact.31.json,exact.33.json 31/100 33/100 0 -1 0 PASS 2203 13.738251249771565
+exact.29.json,exact.31.json 29/100 31/100 0 -1 0 PASS 2013 14.48594764713198
+scale 46 tensor seconds 15.005213428288698
+exact.31.json,exact.33.json 31/100 33/100 1 1 0 PASS 49 15.06661211932078
+exact.27.json,exact.29.json 27/100 29/100 0 1 0 PASS 3659 15.118739936966449
+exact.25.json,exact.27.json 1/4 27/100 0 1 0 PASS 4541 15.234427229035646
+scale 46 tensor seconds 15.535650135949254
+exact.27.json,exact.29.json 27/100 29/100 1 1 0 PASS 127 15.64547987608239
+exact.27.json,exact.29.json 27/100 29/100 0 -1 0 PASS 1931 16.031268635299057
+exact.25.json,exact.27.json 1/4 27/100 0 -1 0 PASS 2145 16.05417180992663
+degree 51 terms 17280 10536 polynomial seconds 8.624245832208544
+degree 51 terms 17280 10536 polynomial seconds 9.68700184719637
+degree 51 terms 17280 10536 polynomial seconds 9.59492262499407
+degree 51 terms 17280 10536 polynomial seconds 9.421908881049603
+degree 51 terms 17280 10536 polynomial seconds 8.216512106824666
+degree 51 terms 17280 10536 polynomial seconds 9.718114112969488
+degree 51 terms 17280 10536 polynomial seconds 9.0620419960469
+degree 51 terms 17280 10536 polynomial seconds 7.28278530575335
+degree 51 terms 17280 10536 polynomial seconds 10.022068448830396
+degree 51 terms 17280 10536 polynomial seconds 10.614111991599202
+scale 46 tensor seconds 11.808866116218269
+exact.35.json,exact12.json 7/20 37/100 0 1 0 PASS 2101 12.580311676021665
+degree 51 terms 17280 10536 polynomial seconds 8.907028851099312
+scale 46 tensor seconds 13.122083047870547
+exact.33.json,exact.35.json 33/100 7/20 1 1 0 PASS 43 13.178880634251982
+exact.35.json,exact12.json 7/20 37/100 0 -1 0 PASS 1651 13.169993344228715
+scale 46 tensor seconds 12.8548798779957
+exact.35.json,exact12.json 7/20 37/100 1 1 0 PASS 35 12.90324863186106
+degree 51 terms 17280 10536 polynomial seconds 10.710023334715515
+scale 46 tensor seconds 13.695816915947944
+scale 46 tensor seconds 13.215434918180108
+exact12.json,exact.39.json 37/100 39/100 1 1 0 PASS 33 13.267484327312559
+scale 46 tensor seconds 10.608099832665175
+scale 46 tensor seconds 12.14122053887695
+scale 46 tensor seconds 13.021572379861027
+exact.39.json,exact.41.json 39/100 41/100 1 1 0 PASS 35 13.082228505983949
+exact.33.json,exact.35.json 33/100 7/20 0 1 0 PASS 2423 14.848100438248366
+scale 46 tensor seconds 14.665652235969901
+scale 46 tensor seconds 14.135713573079556
+exact.43.json,exact.45.json 43/100 9/20 0 1 0 PASS 3749 12.03267203969881
+exact.41.json,exact.43.json 41/100 43/100 0 1 0 PASS 3003 13.516725742723793
+exact.33.json,exact.35.json 33/100 7/20 0 -1 0 PASS 1973 15.773179977200925
+scale 46 tensor seconds 12.171568792778999
+exact12.json,exact.39.json 37/100 39/100 0 1 0 PASS 2153 15.64666715497151
+exact.43.json,exact.45.json 43/100 9/20 1 1 0 PASS 51 12.232019039802253
+exact.39.json,exact.41.json 39/100 41/100 0 1 0 PASS 2429 15.312234738841653
+exact.43.json,exact.45.json 43/100 9/20 0 -1 0 PASS 2857 13.144699580036104
+exact.41.json,exact.43.json 41/100 43/100 0 -1 0 PASS 2229 14.507831726688892
+exact12.json,exact.39.json 37/100 39/100 0 -1 0 PASS 1511 16.358312139753252
+exact.39.json,exact.41.json 39/100 41/100 0 -1 0 PASS 1723 16.071037939749658
+scale 46 tensor seconds 14.709424693137407
+exact.41.json,exact.43.json 41/100 43/100 1 1 0 PASS 43 14.768928409088403
+PASS for N=18, threshold 0.37, zero common neighbors on [-.18,-.08] and [.56,.60], one on [.25,.45]
+PASS pair
+Checking N 18 target 2401689349/20000000 threshold 7/20 upper 93/125
+Additional hypothesis of diagonal sum >= 18/25
+  radial checks S 3
+  radial checks D 3
+  radial checks X 22
+  radial checks Y 22
+Raw 120.08473679860018
+SSD scale 46 magnitude 0.07898209814794654
+SSD nodes 41 loss 0.0
+SXX scale 46 magnitude 0.5549597433486326
+SXX nodes 4033 loss 0.0
+DXX scale 46 magnitude 0.785781238102274
+DXX nodes 2257 loss 0.0
+XXY scale 46 magnitude 38.75536026058148
+XXY nodes 5239 loss 0.0
+YYY scale 46 magnitude 20.295448361214156
+YYY nodes 7011 loss 0.0
+Bound 120.08473679860018 margin 0.00026934860018250475
+PASS crossing excluded, margin in units of 1e-9 >= 269348
+N 18 degree 3 exact 0 threshold 37/100 cap 93/125 raw 120.08833538645614
+0 scale 46 magnitude 62.25504794885592
+boxes 483 loss 0.0
+1 scale 46 magnitude 63.577775931826935
+boxes 1155 loss 0.0
+2 scale 46 magnitude 64.92629760425187
+boxes 3695 loss 0.0
+3 scale 46 magnitude 124.99000911914825
+boxes 11815 loss 0.0
+verified lower bound 120.08833538645614 margin 0.0038679384561371437
+PASS degree <= 3 excluded, margin >= 3867938 x 10^-9
+N 18 degree 7 exact 0 threshold 37/100 cap 93/125 raw 120.08582969070773
+0 scale 46 magnitude 6.32441304835352
+boxes 5361 loss 0.0
+1 scale 46 magnitude 15.730601707489086
+boxes 1793 loss 0.0
+2 scale 46 magnitude 120.24795918195579
+boxes 2639 loss 0.0
+3 scale 46 magnitude 26.704376749173093
+boxes 10189 loss 0.0
+verified lower bound 120.08582969070773 margin 0.0013622427077331638
+PASS degree >= 7 excluded, margin >= 1362242 x 10^-9
+N=18, explicit normalized competitor E < 15010558431/125000000
+radial checks 0 3
+radial checks 1 3
+checking dH, N=18, theta=37/100, cap=3/4, per-triple allowance 2500e-9
+0 scale 46 magnitude 61.55252610480272
+  subdivisions 2563 per-triple loss 0
+1 scale 46 magnitude 0.12486768084245625
+  subdivisions 4431 per-triple loss 0
+2 scale 46 magnitude 33.09609155606664
+  subdivisions 5327 per-triple loss 0
+3 scale 46 magnitude 0.03582161216009183
+  subdivisions 455 per-triple loss 0
+raw 120.06444471965295 constant loss 0.00204 weighted False bound 29726011603068881087049994066394733/247588007857076054979824844800000
+checked: 0 m -1 H +0 V >= -0.991263637
+PASS T-2m+64 <= 0
+radial checks 0 3
+radial checks 1 3
+checking gm, N=18, theta=37/100, cap=93/125, per-triple allowance 2300e-9
+0 scale 46 magnitude 10.766278127617554
+  subdivisions 4241 per-triple loss 0
+1 scale 46 magnitude 0.04706019979187204
+  subdivisions 2129 per-triple loss 0
+2 scale 46 magnitude 18.86026103871629
+  subdivisions 1725 per-triple loss 0
+3 scale 46 magnitude 0.013937368896719704
+  subdivisions 189 per-triple loss 0
+raw 120.36986660766833 constant loss 0.0018768 weighted False bound 93130221269504493465402684281738373/773712524553362671811952640000000
+checked: 1 m +0 H +0 V >= 41.508268771
+radial checks 0 3
+radial checks 1 3
+checking hv, N=18, theta=37/100, cap=93/125, per-triple allowance 1000e-9
+0 scale 46 magnitude 71.73780129120334
+  subdivisions 2017 per-triple loss 0
+1 scale 46 magnitude 0.04276324302854562
+  subdivisions 1435 per-triple loss 0
+2 scale 46 magnitude 38.080087324175466
+  subdivisions 18873 per-triple loss 0
+3 scale 46 magnitude 0.006927379089859187
+  subdivisions 263 per-triple loss 0
+raw 120.06408202952366 constant loss 0.000816 weighted False bound 297262248530639178063882886008938307/2475880078570760549798248448000000
+checked: 1.69877e-12 m +0 H -1 V >= -6.758470738
+radial checks 0 3
+radial checks 1 3
+checking hvm, N=18, theta=37/100, cap=93/125, per-triple allowance 2650e-9
+0 scale 46 magnitude 149.3859938769934
+  subdivisions 3067 per-triple loss 0
+1 scale 46 magnitude 0.10321376588548503
+  subdivisions 3447 per-triple loss 0
+2 scale 46 magnitude 41.12747827290357
+  subdivisions 14929 per-triple loss 0
+3 scale 46 magnitude 0.006644693353621278
+  subdivisions 169 per-triple loss 0
+raw 119.90094383626952 constant loss 0.0021624 weighted False bound 742137511007423545589871813590530737/6189700196426901374495621120000000
+checked: -0.8 m +0 H -1 V >= -43.357608538
+PASS m>=42, n4<=min(6,52-m) for the stated degree range
+radial checks 0 3
+radial checks 1 3
+checking widemd, N=18, theta=37/100, cap=93/125, per-triple allowance 770e-9
+0 scale 46 magnitude 288.75220963378933
+  subdivisions 7187 per-triple loss 0
+1 scale 46 magnitude 3.6692991415844887
+  subdivisions 10413 per-triple loss 0
+2 scale 46 magnitude 105.65881039627673
+  subdivisions 905 per-triple loss 0
+3 scale 46 magnitude 0.017466964243467942
+  subdivisions 457 per-triple loss 0
+raw 120.15646894741941 constant loss 0.00062832 weighted False bound 7437286303333773822641905431741894441/61897001964269013744956211200000000
+checked: 0.784961 m -1 H -0.832476 V >= 28.012512536
+PASS m>=43 given H=0 and the earlier premises
+radial checks 0 3
+radial checks 1 3
+Assumptions 18 [(-1, 37/100), (37/100, 93/125)] [4, 6] maximum common [6, 2] no-common gap [-2/25, 14/25]
+pair partitions 385
+0 scale 46 magnitude 20.31144152041449
+  subdivisions 2019 loss 1/2000000
+1 scale 46 magnitude 0.04638816810505375
+  subdivisions 39029 loss 1556337579513/1099511627776000000
+2 scale 46 magnitude 1.6193330821579792
+  subdivisions 3723 loss 1/2000000
+3 scale 46 magnitude 0.02027824377321963
+  subdivisions 423 loss 1/2000000
+bound 296874566581510336663988015846273841/2475880078570760549798248448000000 margin -55021764846480117857791609374834963/309485009821345068724781056000000000
+PASS histogram base margin -55021764846480117857791609374834963/309485009821345068724781056000000000
+radial checks 0 3
+radial checks 1 3
+Assumptions 18 [(-1, 37/100), (37/100, 93/125)] [4, 6] maximum common [6, 2] no-common gap [-2/25, 14/25]
+pair partitions 380
+0 scale 46 magnitude 25.107179681837394
+  subdivisions 1041 loss 1/2000000
+1 scale 46 magnitude 0.04529783070137228
+  subdivisions 5035 loss 612015922569/549755813888000000
+2 scale 46 magnitude 2.6161569464468073
+  subdivisions 7743 loss 149811750347/274877906944000000
+3 scale 46 magnitude 0.02149413040451975
+  subdivisions 491 loss 1/2000000
+bound 37295452435554236989615092977188527/309485009821345068724781056000000 margin 16388731002370598594849923378682739/38685626227668133590597632000000000
+PASS histogram base margin 16388731002370598594849923378682739/38685626227668133590597632000000000
+radial checks 0 3
+radial checks 1 3
+Assumptions 18 [(-1, 37/100), (37/100, 93/125)] [4, 6] maximum common [6, 2] no-common gap [-2/25, 14/25]
+pair partitions 393
+0 scale 46 magnitude 23.482622819180392
+  subdivisions 923 loss 1/2000000
+1 scale 46 magnitude 0.02283224317854149
+  subdivisions 69087 loss 1789687172569/549755813888000000
+2 scale 46 magnitude 3.8823497598027785
+  subdivisions 16669 loss 524752891319/549755813888000000
+3 scale 46 magnitude 0.026262399235321254
+  subdivisions 645 loss 1/2000000
+bound 9280956837453112612923357145660413/77371252455336267181195264000000 margin -1266101178838179661339531484919159/9671406556917033397649408000000000
+PASS histogram base margin -1266101178838179661339531484919159/9671406556917033397649408000000000
+radial checks 0 3
+radial checks 1 3
+Assumptions 18 [(-1, 37/100), (37/100, 93/125)] [4, 6] maximum common [6, 2] no-common gap [-2/25, 14/25]
+pair partitions 421
+0 scale 46 magnitude 3.121319965337534
+  subdivisions 987 loss 1/2000000
+1 scale 46 magnitude 0.01287528304328589
+  subdivisions 3003 loss 1/2000000
+2 scale 46 magnitude 2.8567779497310966
+  subdivisions 1749 loss 1/2000000
+3 scale 46 magnitude 0.03990179456269516
+  subdivisions 779 loss 1/2000000
+bound 9285383511010889939092500885160413/77371252455336267181195264000000 margin -712766984116013890196564047419159/9671406556917033397649408000000000
+PASS histogram base margin -712766984116013890196564047419159/9671406556917033397649408000000000
+radial checks 0 3
+radial checks 1 3
+Assumptions 18 [(-1, 37/100), (37/100, 93/125)] [4, 6] maximum common [6, 2] no-common gap [-2/25, 14/25]
+pair partitions 294
+0 scale 46 magnitude 320.82437336433816
+  subdivisions 31537 loss 773042391319/549755813888000000
+1 scale 46 magnitude 0.1973754696656158
+  subdivisions 5423 loss 1/2000000
+2 scale 46 magnitude 15.011484876736432
+  subdivisions 8439 loss 1/2000000
+3 scale 46 magnitude 0.008363809558247226
+  subdivisions 461 loss 1/2000000
+bound 297416484517441785409015875483023841/2475880078570760549798248448000000 margin 12717977144950975270690845218915037/309485009821345068724781056000000000
+PASS histogram base margin 12717977144950975270690845218915037/309485009821345068724781056000000000
+radial checks 0 3
+radial checks 1 3
+Assumptions 18 [(-1, 37/100), (37/100, 93/125)] [4, 6] maximum common [6, 2] no-common gap [-2/25, 14/25]
+pair partitions 374
+0 scale 46 magnitude 318.1068902323937
+  subdivisions 26313 loss 2007957610763/1099511627776000000
+1 scale 46 magnitude 0.1694505053144013
+  subdivisions 4171 loss 1/2000000
+2 scale 46 magnitude 8.259502365935688
+  subdivisions 9953 loss 1/2000000
+3 scale 46 magnitude 0.007264569036365742
+  subdivisions 513 loss 1/2000000
+bound 297464213832708100187103041597648841/2475880078570760549798248448000000 margin 18684141553240322531586609547040037/309485009821345068724781056000000000
+PASS histogram base margin 18684141553240322531586609547040037/309485009821345068724781056000000000
+radial checks 0 3
+radial checks 1 3
+Assumptions 18 [(-1, 37/100), (37/100, 93/125)] [4, 6] maximum common [6, 2] no-common gap [-2/25, 14/25]
+pair partitions 361
+0 scale 46 magnitude 298.9115981442066
+  subdivisions 15267 loss 556912579513/1099511627776000000
+1 scale 46 magnitude 0.10814257380769732
+  subdivisions 25807 loss 114890273611/137438953472000000
+2 scale 46 magnitude 7.132952056352238
+  subdivisions 11287 loss 1/2000000
+3 scale 46 magnitude 0.008090290245775122
+  subdivisions 443 loss 1/2000000
+bound 297373129292020302364040521682555091/2475880078570760549798248448000000 margin 7298573967265594648771620160321287/309485009821345068724781056000000000
+PASS histogram base margin 7298573967265594648771620160321287/309485009821345068724781056000000000
+radial checks 0 3
+radial checks 1 3
+Assumptions 18 [(-1, 37/100), (37/100, 93/125)] [4, 6] maximum common [6, 2] no-common gap [-2/25, 14/25]
+pair partitions 377
+0 scale 46 magnitude 250.72569341225224
+  subdivisions 14039 loss 25422822309/34359738368000000
+1 scale 46 magnitude 0.1160332333374896
+  subdivisions 18727 loss 186436250347/274877906944000000
+2 scale 46 magnitude 1.777484533311025
+  subdivisions 8627 loss 1/2000000
+3 scale 46 magnitude 0.009414866855053106
+  subdivisions 393 loss 1/2000000
+bound 148700776393376549618923872497988483/1237940039285380274899124224000000 margin 5425755404432601937337267169027831/154742504910672534362390528000000000
+PASS histogram base margin 5425755404432601937337267169027831/154742504910672534362390528000000000
+radial checks 0 3
+radial checks 1 3
+Assumptions 18 [(-1, 37/100), (37/100, 93/125)] [4, 6] maximum common [6, 2] no-common gap [-2/25, 14/25]
+pair partitions 399
+0 scale 46 magnitude 212.84633150925168
+  subdivisions 109717 loss 574613548263/1099511627776000000
+1 scale 46 magnitude 0.10971246787185862
+  subdivisions 2661 loss 1/2000000
+2 scale 46 magnitude 3.661199915725149
+  subdivisions 7889 loss 1/2000000
+3 scale 46 magnitude 0.018547803924192863
+  subdivisions 639 loss 1/2000000
+bound 297328681533082336750741766294742591/2475880078570760549798248448000000 margin 1742604100019892986427196683758787/309485009821345068724781056000000000
+PASS histogram base margin 1742604100019892986427196683758787/309485009821345068724781056000000000
+PASS all nine histogram tests, exact header identical
+hist18.h: OK
+7 splits 12 kept 1
+8 splits 20 kept 2
+9 splits 58 kept 4
+10 splits 153 kept 10
+11 splits 476 kept 25
+12 splits 1439 kept 87
+13 splits 5842 kept 313
+14 splits 24216 kept 1357
+15 splits 118840 kept 6244
+16 splits 612079 kept 30926
+17 splits 3358819 kept 158428
+18 splits 10696999 kept 421525
+Read 2612771 targets. Stride 1
+depth visited final histogram explicit_bijection two_cut next_trials
+0 421525 345 230 115 0 7481690
+1 3955971 18737 13340 5397 0 51751114
+2 13746774 411800 311655 100029 116 123314234
+3 22253831 3279704 2518451 758885 2368 122954178
+4 17820672 8674035 6331303 2331214 11518 46627126
+5 6642249 6642249 4139532 2490896 11821 0
+PASS full coverage elapsed 4.09243
+PASS counts
+7ec43f949b6be987 PASS 120.088491809473857947 gap >= 0.004024361473857947 sha256 847d7e03fb8ea8a16fe0f2fd9ce4e2e4da60584c037411c0057370741c10294f
+e2a918d7b6f87440 PASS 120.089266886320530219 gap >= 0.004799438320530219 sha256 bb27b967ec5036de0e853a39b01c14e0141fa29027112d40a4e6fd4f635b9dbe
+732feb0c92ab30d1 PASS 120.088145833963175633 gap >= 0.003678385963175633 sha256 35f6d123e5f9a231c0fb8fa0114c74f3e1e62642c45b589e413e203b8e712287
+PASS solo
+Checking in <checkout>/thomson18.wadwRtra/rank-proof.YyhLpjDB
+radial checks 0 3
+radial checks 1 3
+0 scale 46 magnitude 6.899815941841183
+  edges 0 subdivisions 25383 loss 2938253297569/2748779069440000000
+1 scale 46 magnitude 0.14353495279409856
+  edges 1 subdivisions 67921 loss 2706171266319/2748779069440000000
+2 scale 46 magnitude 15.12321053903672
+  edges 2 subdivisions 36031 loss 1396134017013/5497558138880000000
+3 scale 46 magnitude 0.01828194798584093
+  edges 3 subdivisions 919 loss 1/10000000
+verified base -33564634991149909360077498887761797/77371252455336267181195264000000000 floor in normalized units -11924553785701
+PASS. Lower support vertices 14111
+family graphs open rank3 uniform5 fixed6 fixed5 stored5 stored6 fallback cpu_s elapsed_s hash
+18-hist0 115 29 23 58 3 1 0 1 0 0.33 0.3 472f7a09967d55b135d5b8fdaa0e1c9f8f9d6f5437fa7072e8d6c52113877758
+18-extra-hist0 0 0 0 0 0 0 0 0 0 0.0 0.3 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+18-hist1 4265 175 2360 1055 25 646 2 2 0 7.16 7.2 fa55e5c07c734f2d1bb7561458fd2d54b72d3a29fba9088e511b2b6a6ea47ad3
+18-extra-hist1 44 0 0 44 0 0 0 0 0 0.03 7.3 05ca6137c1d6f0f69def61482127840a83661920dad053b105c06f9255e37f6f
+18-hist2 70999 656 57368 9202 146 3618 3 6 0 51.83 13.6 a3e25142155dfe796693670922cd0f06cefbb9df9faf186fd2f2c51702cfe0af
+18-extra-hist2 3062 0 2007 1055 0 0 0 0 0 1.28 14.9 c575d6ed96cd7aa3b1216f6c8b46dde982c97e3b73c807f2d9741ed078464da2
+progress 18-hist3 50 [463, 188254, 13238, 96, 2738, 5, 6, 0] 24.0
+progress 18-hist3 100 [1072, 374465, 24467, 246, 9327, 9, 14, 0] 29.2
+18-hist3 459736 1102 421440 25920 268 10982 9 15 0 172.02 29.6 67d2c04d5de6ba4a93af76c20b7856d538cf3d139088388b96f7be668952acf1
+18-extra-hist3 48475 0 45360 2786 0 329 0 0 0 8.36 30.4 ac124fe5832a0453db3a8f670b83ff4c4cd2945bd7f77f6f3cc862b65014d3d7
+progress 18-hist4 50 [165, 196086, 6316, 38, 2191, 4, 0, 0] 35.1
+progress 18-hist4 100 [322, 391837, 13556, 77, 3800, 7, 1, 0] 39.3
+progress 18-hist4 150 [535, 585676, 20261, 154, 7760, 9, 5, 0] 44.2
+progress 18-hist4 200 [736, 781932, 27222, 211, 9082, 9, 8, 0] 45.3
+progress 18-hist4 250 [1021, 976022, 35755, 280, 10900, 10, 12, 0] 51.0
+18-hist4 1082098 1022 1032816 36966 280 10992 10 12 0 258.08 51.0 3582c8593dd0e87561f41704893c302e6ea8def17ba7d3fe4b9df79fa4b93035
+18-extra-hist4 165858 0 163814 1583 0 461 0 0 0 14.39 52.2 dd15a8556cf8b771f0b6d9d1d4f622c7e03e093a4496c3d58ec4cc2300b669ec
+progress 18-hist5 50 [100, 196848, 6351, 29, 1470, 2, 0, 0] 56.4
+progress 18-hist5 100 [290, 392497, 13737, 74, 2990, 7, 5, 0] 60.0
+progress 18-hist5 150 [519, 588825, 20243, 124, 4670, 8, 11, 0] 63.1
+18-hist5 674840 519 648081 21248 125 4848 8 11 0 134.83 63.1 d4c4daf0c6dc3e0c435cdf8c66901c45bc3b8390ddd8d8b2cf050259184eb192
+18-extra-hist5 103279 0 102866 393 0 20 0 0 0 8.02 63.9 0f18551d057c87f5d89271c71628c62610bd7e298be416656a338feb37df1ded
+PASS 2612771 records, exact open lists match the six original .left files.
+TOTAL 3503 2476135 100310 847 31897 32 47 0
+PASS rank
+Recovering in <checkout>/thomson18.wadwRtra/tree-proof.eUPWg3rR
+1 roots 2594 leaves 19.5 cpu_s 19.53 elapsed_s 0 mismatching streams
+2 roots 5321 leaves 44.48 cpu_s 25.02 elapsed_s 0 mismatching streams
+3 roots 7905 leaves 72.15 cpu_s 27.7 elapsed_s 0 mismatching streams
+4 roots 10607 leaves 100.96 cpu_s 28.85 elapsed_s 0 mismatching streams
+5 roots 13597 leaves 130.9 cpu_s 29.97 elapsed_s 0 mismatching streams
+6 roots 16792 leaves 164.73 cpu_s 33.86 elapsed_s 0 mismatching streams
+7 roots 20481 leaves 199.36 cpu_s 34.73 elapsed_s 0 mismatching streams
+8 roots 24165 leaves 234.75 cpu_s 35.44 elapsed_s 0 mismatching streams
+9 roots 27111 leaves 273.93 cpu_s 39.39 elapsed_s 0 mismatching streams
+50 roots 121066 leaves 1322.8 cpu_s 99.39 elapsed_s 0 mismatching streams
+100 roots 166787 leaves 1679.32 cpu_s 123.15 elapsed_s 0 mismatching streams
+150 roots 185737 leaves 1840.99 cpu_s 132.9 elapsed_s 0 mismatching streams
+200 roots 197394 leaves 1933.3 cpu_s 139.61 elapsed_s 0 mismatching streams
+250 roots 204922 leaves 1994.79 cpu_s 143.48 elapsed_s 0 mismatching streams
+300 roots 210348 leaves 2039.02 cpu_s 146.58 elapsed_s 0 mismatching streams
+350 roots 214300 leaves 2071.57 cpu_s 148.98 elapsed_s 0 mismatching streams
+400 roots 217268 leaves 2096.24 cpu_s 150.5 elapsed_s 0 mismatching streams
+450 roots 219686 leaves 2116.4 cpu_s 152.01 elapsed_s 0 mismatching streams
+500 roots 221635 leaves 2132.66 cpu_s 153.04 elapsed_s 0 mismatching streams
+550 roots 223254 leaves 2146.17 cpu_s 154.05 elapsed_s 0 mismatching streams
+600 roots 224651 leaves 2157.98 cpu_s 154.84 elapsed_s 0 mismatching streams
+650 roots 225814 leaves 2167.6 cpu_s 155.55 elapsed_s 0 mismatching streams
+700 roots 226815 leaves 2176.0 cpu_s 156.15 elapsed_s 0 mismatching streams
+750 roots 227664 leaves 2183.82 cpu_s 156.72 elapsed_s 0 mismatching streams
+800 roots 228414 leaves 2192.54 cpu_s 157.31 elapsed_s 0 mismatching streams
+850 roots 229095 leaves 2200.8 cpu_s 157.88 elapsed_s 0 mismatching streams
+900 roots 229715 leaves 2208.54 cpu_s 158.46 elapsed_s 0 mismatching streams
+950 roots 230282 leaves 2215.55 cpu_s 158.94 elapsed_s 0 mismatching streams
+1000 roots 230798 leaves 2221.86 cpu_s 159.38 elapsed_s 0 mismatching streams
+1050 roots 231271 leaves 2227.56 cpu_s 159.8 elapsed_s 0 mismatching streams
+1100 roots 231708 leaves 2232.89 cpu_s 160.16 elapsed_s 0 mismatching streams
+1150 roots 232108 leaves 2237.85 cpu_s 160.51 elapsed_s 0 mismatching streams
+1200 roots 232476 leaves 2242.25 cpu_s 160.83 elapsed_s 0 mismatching streams
+1250 roots 232826 leaves 2246.54 cpu_s 161.12 elapsed_s 0 mismatching streams
+1300 roots 233141 leaves 2250.39 cpu_s 161.4 elapsed_s 0 mismatching streams
+1350 roots 233441 leaves 2253.92 cpu_s 161.65 elapsed_s 0 mismatching streams
+1400 roots 233727 leaves 2257.32 cpu_s 161.9 elapsed_s 0 mismatching streams
+1450 roots 233977 leaves 2260.35 cpu_s 162.1 elapsed_s 0 mismatching streams
+1500 roots 234227 leaves 2263.36 cpu_s 162.32 elapsed_s 0 mismatching streams
+1550 roots 234477 leaves 2266.3 cpu_s 162.53 elapsed_s 0 mismatching streams
+1600 roots 234683 leaves 2268.84 cpu_s 162.71 elapsed_s 0 mismatching streams
+1650 roots 234883 leaves 2271.3 cpu_s 162.88 elapsed_s 0 mismatching streams
+1700 roots 235083 leaves 2273.77 cpu_s 163.06 elapsed_s 0 mismatching streams
+1750 roots 235283 leaves 2276.2 cpu_s 163.23 elapsed_s 0 mismatching streams
+1800 roots 235454 leaves 2278.37 cpu_s 163.38 elapsed_s 0 mismatching streams
+1850 roots 235604 leaves 2280.33 cpu_s 163.53 elapsed_s 0 mismatching streams
+1900 roots 235754 leaves 2282.26 cpu_s 163.66 elapsed_s 0 mismatching streams
+1950 roots 235904 leaves 2284.17 cpu_s 163.8 elapsed_s 0 mismatching streams
+2000 roots 236054 leaves 2286.06 cpu_s 163.93 elapsed_s 0 mismatching streams
+2050 roots 236167 leaves 2287.61 cpu_s 164.04 elapsed_s 0 mismatching streams
+2100 roots 236267 leaves 2289.02 cpu_s 164.14 elapsed_s 0 mismatching streams
+2150 roots 236367 leaves 2290.46 cpu_s 164.25 elapsed_s 0 mismatching streams
+2200 roots 236467 leaves 2291.91 cpu_s 164.35 elapsed_s 0 mismatching streams
+2250 roots 236567 leaves 2293.36 cpu_s 164.45 elapsed_s 0 mismatching streams
+2300 roots 236667 leaves 2294.79 cpu_s 164.56 elapsed_s 0 mismatching streams
+2350 roots 236767 leaves 2296.21 cpu_s 164.66 elapsed_s 0 mismatching streams
+2400 roots 236860 leaves 2297.55 cpu_s 164.75 elapsed_s 0 mismatching streams
+2450 roots 236910 leaves 2298.47 cpu_s 164.81 elapsed_s 0 mismatching streams
+2500 roots 236960 leaves 2299.37 cpu_s 164.88 elapsed_s 0 mismatching streams
+2550 roots 237010 leaves 2300.25 cpu_s 164.94 elapsed_s 0 mismatching streams
+2600 roots 237060 leaves 2301.12 cpu_s 165.0 elapsed_s 0 mismatching streams
+2650 roots 237110 leaves 2302.05 cpu_s 165.07 elapsed_s 0 mismatching streams
+2700 roots 237160 leaves 2302.95 cpu_s 165.13 elapsed_s 0 mismatching streams
+2750 roots 237210 leaves 2303.83 cpu_s 165.2 elapsed_s 0 mismatching streams
+2800 roots 237260 leaves 2304.74 cpu_s 165.26 elapsed_s 0 mismatching streams
+2850 roots 237310 leaves 2305.65 cpu_s 165.33 elapsed_s 0 mismatching streams
+2900 roots 237360 leaves 2306.57 cpu_s 165.39 elapsed_s 0 mismatching streams
+2950 roots 237410 leaves 2307.48 cpu_s 165.46 elapsed_s 0 mismatching streams
+3000 roots 237460 leaves 2308.41 cpu_s 165.52 elapsed_s 0 mismatching streams
+3050 roots 237510 leaves 2309.31 cpu_s 165.59 elapsed_s 0 mismatching streams
+3100 roots 237560 leaves 2310.24 cpu_s 165.65 elapsed_s 0 mismatching streams
+3150 roots 237610 leaves 2311.18 cpu_s 165.72 elapsed_s 0 mismatching streams
+3200 roots 237660 leaves 2312.09 cpu_s 165.79 elapsed_s 0 mismatching streams
+3250 roots 237710 leaves 2312.96 cpu_s 165.85 elapsed_s 0 mismatching streams
+3300 roots 237760 leaves 2313.86 cpu_s 165.91 elapsed_s 0 mismatching streams
+3350 roots 237810 leaves 2314.77 cpu_s 165.98 elapsed_s 0 mismatching streams
+3400 roots 237860 leaves 2315.69 cpu_s 166.04 elapsed_s 0 mismatching streams
+3433 roots 237893 leaves 2316.29 cpu_s 166.09 elapsed_s 0 mismatching streams
+wrote full/18_338efc4fcf7a4a88.tree.gz 1 2572 197299cb7bf41ae7ccc4e28b684bae21a8fbd92182c90afdd5668aea17a9fadd
+wrote full/18_a661ca60df9e5cb6.tree.gz 1 6399 3d90e8ddfac47332030034a04e32946dd8ae5b8e985f6036797c2fd66c24b357
+wrote full/18_b82a68904c714a4e.tree.gz 1 5289 6532ce5ce8ced116f1f911202266054842d08ced35df581f5f1ece619378b883
+wrote full/18_d3209fba140475d3.tree.gz 1 3970 27f41c5c092305c91051b553e14b2b0b2533ff5caa3b01cd62fd56676c3d7cbf
+wrote hist/07a383212d63a8de.ref.gz 1 1937 ba2ded9f946eb10be349921ac8450f266b37a785e415f57429b8e53929f730c2
+wrote hist/18-37-d0.cuts.gz 16 54 655d5d62af6e042a9617a143cfef157c3ad4157d22aba494428513cc54e84e68
+wrote hist/18-37-d0.deep.gz 2 103 8ed13f235d9a6a9ae4bd85d62377540f92e87757419396631e2565e690538d7f
+wrote hist/18-37-d0.last.gz 3 3343 0a13f2eadbeb5cc04bd41afeae15181ec59a271a0256bd8cfb2e0020bf53ecc2
+wrote hist/18-37-d1.cuts.gz 99 438 2db853ecf6b139f0f3ea87d001535ad7ebefb998ae94be0b9e788d126577eddb
+wrote hist/18-37-d1.deep.gz 43 3186 671db872d75d4ed727ee88654fdb1364759e098959d95bddf759773261de1e2a
+wrote hist/18-37-d1.last.gz 12 8874 d216f816769c45c3b7a839f87103fb49595242bdc03bb1558d8778abe30f6345
+wrote hist/18-37-d2.cuts.gz 446 1636 96d7dbf5c1f1ef73adf5a90a3ed02d927a2ed5fb0dee425659b2fe75c3053db8
+wrote hist/18-37-d2.deep.gz 139 11107 0f2496a21607eb21426ede3da598703a4afd1a0bd0b2161ea7811f976226fa73
+wrote hist/18-37-d2.last.gz 34 27945 623ee002ead9437bf46f4c19b0623ba86a4d8ef340274154cf47c1364287a497
+wrote hist/18-37-d3.cuts.gz 826 3153 129fe6b438c2ceab6cb0fe842aa1559bc7dc79655fb30af12cdccef88e2322c8
+wrote hist/18-37-d3.deep.gz 199 11950 467e1f39f259c597f9163173a97e1e664ff1d0a160938253db998f566d32464e
+wrote hist/18-37-d3.last.gz 51 37490 4ac11d8b745812eb10f3955f70790eab38915a6570f75e8fbd218c97556d1cad
+wrote hist/18-37-d4.cuts.gz 830 3156 cb877f759e7e8081de87f748d8939438421014ca55ef31d0eae428f88969de70
+wrote hist/18-37-d4.deep.gz 161 10119 7918bc47727856c8fd94006bbe7e3360ea0b7569ab21b815ef0ab5bf0e7f4cba
+wrote hist/18-37-d4.last.gz 19 12212 99b689081bb72d82bee967268dc77c6bc4686ee7a79e638dc7ec630976cb2bee
+wrote hist/18-37-d5.cuts.gz 463 1763 2a70227d7adc932ded0cfb0931d5fa3877ade7ea7921461b0baa7a4f9ac8c2d9
+wrote hist/18-37-d5.deep.gz 47 2186 d5866a6d85d12d5536cfff57227df729e46fe6c352a67ca187884d66306aa25d
+wrote hist/18-37-d5.last.gz 8 3178 5433ae02d692c4f250fff2c01cc9b728d273a891ff45efe34f8468aeddc795c3
+wrote hist/1cbcfcbf62d1f0e1.ref.gz 1 2946 fb70276f0f120fd65a33bfeea2981a8e910aad09f49ec71a3813ad3e10da66ec
+wrote hist/25bc14f3dc276cf7.ref.gz 1 3195 71011d3b8b2a2b9c03b21535c07d6c72b59988b7557a047cfb017e429c09239a
+wrote hist/282d362660bd120b.ref.gz 1 3977 f4668e12371087f061c2d8460dfe62b3a4e83dc9d9cdd3ad120674f017c644d2
+wrote hist/28df5271ff0a5605.ref.gz 1 2584 c8ad5db5b61cb6f9f2960c44a36e7bf75904c90a41231f53117fa3f6bfb77286
+wrote hist/2a2a499de089753e.ref.gz 1 2458 3254dfb3760fc281ff51c7c3f5dbda1700ae8886112aead4f68c894c06729672
+wrote hist/340220cd2910be29.ref.gz 1 2366 fa0afd2de7a8c9bbffc4978a88aaabf01aff042dd667b9fdf7f0d6783d073dc2
+wrote hist/3faf1f6cc736f5ce.ref.gz 1 2456 bae89f3f3406d4fe8c0fa55d4d7a51c71baabfa5823072cae0c8572a254cfa7d
+wrote hist/425f0c05b2693c43.ref.gz 1 2727 ac50ecb90cf4030ce9f04b86a8fa6adeb57d6cac66b6662df6bcbaa85e97f701
+wrote hist/61f28cd2e43a4d15.ref.gz 1 2113 8c54df81f29af5a2c1fc3d4b9d5ea48cca99a2d80d13821a931f4ee2126d6abd
+wrote hist/6d4f29fb2dbc580e.ref.gz 1 3689 d1ea1b1bf48e3798b72ab7d73b301e120bc3af8009b075d5d72c890b541f7fb8
+wrote hist/72ea383a648a4d19.ref.gz 1 2472 95308cc809bda6557a7a8a6be1263ea566544f6ba6764dddf66f57fed9ed6a6d
+wrote hist/88c0c1a57d10942d.ref.gz 1 2466 b55c30bcfbcd47c5f8ce52b9f6d7b773c0d4c4fce8cdb1d250ce8724bdc41270
+wrote hist/8b9cb3f7df4891a6.ref.gz 1 2990 99b73cae93ed846318fa8166f181eafd763494c9f7405da00be4295723fa0091
+wrote hist/8f41f1705844b19d.ref.gz 1 2287 02667eba503b52e12e979a5058add298c3fe7e628ca8e1e664e0da4634aa053f
+wrote hist/9479a26accbbec4f.ref.gz 1 2572 e70959a642ea527b10312735493612ab25a13d98b262fbe00481873649deb864
+wrote hist/971cd4c8c4988ce9.ref.gz 1 2594 90cdf3686946ca488e53ba0d3186c86a6c3d7f7b74ea14d5ad3675f8d40bbd5b
+wrote hist/aad2b4bde5100167.ref.gz 1 2451 e3297b29cbda7a51736ec3192aa7e235206189926fb2b06071e38c5192896549
+wrote hist/b751264485fa8147.ref.gz 1 1390 0a2b225cfba4aaea67d6dc98b1786ceb35ad37f2b958344cc83645cf19ae9f94
+wrote hist/bc471f26cc9379e3.ref.gz 1 1209 4b0cfde69229ab09ce74d1ee9f16b2d5d64f8274f0f464ceb539c28e85a923f3
+wrote hist/c167a3d1630d2dae.ref.gz 1 2334 98b3d2fb7149f2a093d1236ed3bc1552c2ae679a9752ce2183d10f448bd012a5
+wrote hist/c3d3236f203ced20.ref.gz 1 3684 eee8bf23bfa105414b3846ee0ba315b56b9abe12629bd804edd9c33336b06575
+wrote hist/c5845e61a24fd71a.ref.gz 1 2053 9574f692997fc73209e0c2e30184d0513a0509fce1c0c9ee7d60e4edb834df7a
+wrote hist/cb3e7079f3158a1a.ref.gz 1 1935 ed4260f1657b9db0ef848bdfbef3126047fbf35e87650533545479cbc0b79378
+wrote hist/d380d0712b4d2968.ref.gz 1 1978 5d1c4e170d744344870c71022e6aa98febdd10ab4ea504ccb610fbf3c11c6f8b
+wrote hist/db9d41ffc242d566.ref.gz 1 1638 4cfc459579e76ab557bc4e7435fd0f72488641d9ccfd0e5132afca4007fe1666
+wrote hist/dc07bf4158e8d2d5.ref.gz 1 2410 082e48c75600d7c8439357e490ef0006a99deb9bd68adb20af3260b097d52f8b
+wrote hist/df180a6567b4ddec.ref.gz 1 1903 43baa6270db5787e66c5b484aaa43c202f1a2a5782421089c4d748b7b12f67b8
+wrote hist/f032ff026b07fe35.ref.gz 1 2702 a1fcf4fd4c37654bc4863070fb7083880788b318fe9f5a932ac0df0eb7bd1ef8
+wrote hist/fc44fbbb563ede61.ref.gz 1 3996 a5a2a232e7260b33dc53daff40b10f8c68d8f81e0895df26ccec5f9eba639b77
+wrote hist/fe47a2a1450fc129.ref.gz 1 2258 ee713044fc3591b5ecb7fe95dc83c5eb50e36f4557f74b20370e403a537e81c1
+PASS 53 streams, 3433 trees, 237893 leaves, 0 legacy streams.
+18-37-d0.cuts.gz 16 54 3487
+18-37-d1.cuts.gz 99 438 3388
+18-37-d2.cuts.gz 446 1636 2942
+18-37-d3.cuts.gz 826 3153 2116
+18-37-d4.cuts.gz 830 3156 1286
+18-37-d5.cuts.gz 463 1763 823
+18-37-d0.deep.gz 2 103 821
+18-37-d1.deep.gz 43 3186 778
+18-37-d2.deep.gz 139 11107 639
+18-37-d3.deep.gz 199 11950 440
+18-37-d4.deep.gz 161 10119 279
+18-37-d5.deep.gz 47 2186 232
+18-37-d0.last.gz 3 3343 229
+18-37-d1.last.gz 12 8874 217
+18-37-d2.last.gz 34 27945 183
+18-37-d3.last.gz 51 37490 132
+18-37-d4.last.gz 19 12212 113
+18-37-d5.last.gz 8 3178 105
+18_a661ca60df9e5cb6.tree.gz 1 6399 104
+18_b82a68904c714a4e.tree.gz 1 5289 103
+18_338efc4fcf7a4a88.tree.gz 1 2572 102
+18_d3209fba140475d3.tree.gz 1 3970 101
+07a383212d63a8de.ref.gz 1 1937 100
+1cbcfcbf62d1f0e1.ref.gz 1 2946 99
+25bc14f3dc276cf7.ref.gz 1 3195 98
+282d362660bd120b.ref.gz 1 3977 97
+28df5271ff0a5605.ref.gz 1 2584 96
+2a2a499de089753e.ref.gz 1 2458 95
+340220cd2910be29.ref.gz 1 2366 94
+3faf1f6cc736f5ce.ref.gz 1 2456 93
+425f0c05b2693c43.ref.gz 1 2727 92
+61f28cd2e43a4d15.ref.gz 1 2113 91
+6d4f29fb2dbc580e.ref.gz 1 3689 90
+72ea383a648a4d19.ref.gz 1 2472 89
+88c0c1a57d10942d.ref.gz 1 2466 88
+8b9cb3f7df4891a6.ref.gz 1 2990 87
+8f41f1705844b19d.ref.gz 1 2287 86
+9479a26accbbec4f.ref.gz 1 2572 85
+971cd4c8c4988ce9.ref.gz 1 2594 84
+aad2b4bde5100167.ref.gz 1 2451 83
+b751264485fa8147.ref.gz 1 1390 82
+bc471f26cc9379e3.ref.gz 1 1209 81
+c167a3d1630d2dae.ref.gz 1 2334 80
+c3d3236f203ced20.ref.gz 1 3684 79
+c5845e61a24fd71a.ref.gz 1 2053 78
+cb3e7079f3158a1a.ref.gz 1 1935 77
+d380d0712b4d2968.ref.gz 1 1978 76
+db9d41ffc242d566.ref.gz 1 1638 75
+dc07bf4158e8d2d5.ref.gz 1 2410 74
+df180a6567b4ddec.ref.gz 1 1903 73
+f032ff026b07fe35.ref.gz 1 2702 72
+fc44fbbb563ede61.ref.gz 1 3996 71
+fe47a2a1450fc129.ref.gz 1 2258 70
+PASS 3503 minus 3433 equals 70. Verified 237893 leaves. Minimum margin 32652091267/4294967296000000000
+PASS medium
+regenerating 844 trees from 1423 subtrees
+chunks 100 trees 100 s 0.6
+chunks 200 trees 199 s 1.6
+chunks 300 trees 277 s 4.3
+chunks 400 trees 373 s 4.8
+chunks 500 trees 470 s 5.6
+chunks 600 trees 569 s 7.6
+chunks 700 trees 662 s 12.8
+chunks 800 trees 732 s 18.5
+chunks 900 trees 766 s 27.1
+chunks 1000 trees 778 s 36.5
+chunks 1100 trees 786 s 51.1
+chunks 1200 trees 786 s 60.8
+chunks 1300 trees 792 s 69.7
+chunks 1400 trees 836 s 76.8
+PASS uncompressed SHA-256 digests 844 trees, 844 generated, 0 already present
+PASS cuts 4aefe3edf5d3831e 10 stages 267 cuts 33937 leaves minimum 528137073216345/4398046511104
+terminal widths / 10^-9 320000000 160000000 170000000 320000000 180000000 180000000 320000000 320000000 300000000 320000000 320000000 320000000 350000000 320000000 320000000 300000000 320000000 320000000 300000000 308624199 165000000 288176301 280774527 200000000 200000000 214928764 150000000 150000000 346589576 130000000 107526129 95952564 395823699 82751601 68852832
+PASS cuts 80fe6380ba8b19d7 22 stages 577 cuts 381299 leaves minimum 264068536549613/2199023255552
+terminal widths / 10^-9 320000000 169000000 179000000 300000000 180000000 190614452 320000000 329000000 300000000 320000000 320000000 320000000 422000000 300000000 320000000 300000000 320000000 352000000 300000000 308624199 165000000 288176301 280774527 200000000 200000000 214928764 150000000 150000000 346589576 130000000 107526129 95952564 335823699 82751601 68852832
+Lower bound on terminal boxes 120.084853750897060345
+PASS two marked flip graphs 4aefe3edf5d3831e 80fe6380ba8b19d7
+PASS marked
+7c56ec6b79860604 49978 528137073568032 775646e84b6ee28c171e82851542bc5e75e4e801f1b33d5877750f21e1fafa30
+2ae395479caec2ee 68032 528137073278671 795f9591e94e608a97353e9d9c2dc0e902a9cb7820d1938d69e60297ad606627
+953da6a2468bd54c 16628 528137073859725 b4fdd8e088773a5360e708a1e55e10f65d9c469354961a0456779c608d70a492
+aa75e2b328c4f38c 18964 528137073200428 7a5aa77dbb6b052e8360c5e870a572837a0b28244d1d8224d4696e38e3bea2bc
+ffff62151a8e0a05 18308 528137073973183 d6f83e3685229b64063ee68648ef346d5309ef9b0f7dbeb8b45f909b663bc7c4
+2dd6d63bf20e9542 19456 528137073270354 4314c42a371a656453b2ef99b525372a6c315a2c575fc75b266a42915d9df922
+325726b162ae4875 21037 528137073160348 95d144ff2182089341492dcdfac560f6a415de6ae514130762a8d46fda83a188
+e05a27b4a6498ef6 47065 528137073308472 7ed141d3b6f00bec9fe709ae07c9b392570d5435de77779c5000239262ae6bbf
+5c5e66f79818ff10 98276 528137073146845 e9d3760add1c269d898457e0d93b65f51513b94c5adf0d881abc653780b958bd
+5a31e57a4b469f43 110297 528137073474829 d5067022b0551ecfe2645a04bd4184a49fcdad742c06bb8fd4bd01478197c545
+2e051426009f3c2e 43596 528137073281989 f732d14e9789428b75dc5a424fa3a99494966e92804596fce69c29c589273a99
+1f3d7410d989fbd3 40224 528137073210782 811c2684fa09d2c55b5c4cbe26ca84e63d35f17b9e6e238a768bdf942fbd097f
+4ac07dc3455758fd 40222 528137073098098 83f2e681246d600e1b61e05907ebfb0329c8c462ba5e739fdd021d11f195c657
+2f12143b1f9d1006 116172 528137073156764 a64e99446cff1a1d7c776ffaea1e32293c06cb4583be37a52f8065fca0cc3b5a
+9b284d4370cc2492 15166 528137073411698 62a815a7af33f30a23d5a2a7c3799c10eb288dc0d258d56e9ff632d4565f0036
+fbfb3ef82304e56b 120837 528137073121870 00401996bb020d95403b219eb000cf91752b17fafb4e981b45e6c1cf4ca6e82f
+d1500082cd38aee8 13532 528137075836080 1ab36a411bd1c9d43fdcaa89045c336c33b03f3948b7df863ea004e8a296e843
+ed52e1e4d3b15e7c 139152 528137073105019 38e2271a4c7da88a2aa9a7c9abd04e5f1195e0931051c94c3f18731f34709fce
+7afba8ea837bd254 12586 528137073856204 65ac84dd0c96d96085931850698da192cc4ab6363b047e15eed6eb7e9e00fe3b
+d7b9effc09799595 33214 528137073248496 17a046a5fc9f480320ab8bfc6e7b88fab0996c8fc11e9d193692395ac20b8c99
+86fbba926a0a5852 11199 528137074231430 5e6efbd331f28badd584cfd7e8438ebd6e944840a8573bacc32e43de2c09d492
+6134a36e0c1ef389 11198 528137073307951 269b89ec79b1bf5b599383f4869e8b094578e237bb9d989c14feaf2c6a064170
+f49b82c100cb8e31 28276 528137073225566 b0dc20e2e00e9eaaf3b155356330ed79a2a3015f06e50b147bf40a315f9ad339
+98dca96197aaa44b 10947 528137073545823 73097044e24b01373cf48c5919f59dd1601c92a09afa6304394ae5b8fdd283f3
+7feb75c24f154b7c 9845 528137074453714 eb8a2ae61825b72ea7002252b90332a2eb08d3435529bccc6fbd2464d013f28d
+bc8b0f9481a92e33 9439 528137074163251 8e76bd7fc2dcb8b2576e3aebf27d12ded18294ce15bf1a1b61b4eaa631d11c8a
+9744353c65a44f17 10297 528137073851360 206f908947f5ea3f94455a3fa57283e16857dcae07abdcec321282fd9a928792
+053732aed8837ce3 25779 528137073727051 13756dbedbb30e9d83a0fc6628e702a53b3adb8c5b016ae047fe4105c938ad40
+d5c152ddbe50931c 9281 528137076611657 2b0142f6e14ca4848b382584c3b5e45da31510f86f4fdf3998f087b7c0be174a
+32cfe053446b1a88 24521 528137073353011 926e90462df13f2674396ffcb77a351e19cafa509893c02e56d4a5146ddee0ab
+b00afd9aee014bab 9129 528137073148596 37e0b7f56aa5b6711584e05f3108ee1eaff76713dc3be8137ba3c15d071c1604
+71b46325071147eb 22806 528137073605414 6a656c26ea2e28c3329bcee767d549fe0e6b8b2290ca30b39e11ecd7e8f33299
+b9b4c2209936bb9e 8777 528137073405359 5eda9d94aa6af7bb1f261ad49d02bb3a9586cb3646eea4475c515109fda5cb8f
+4e72f5a4d14a1018 8355 528137078262536 16fd68c9c5b27af31811622e28ac05b9d17e8d85d4435b0f1f56a28f77a22f76
+a70889ca63073704 17313 528137073561481 97bcc2d1edd715804be2c47d9eccb0824f7ebe0d0e3f284a7a5dc1bd93a6bfd0
+39b8d869d81b2ca9 14708 528137073165162 9bb6464c8744eca8e87531e27647d8c1a05a900f697448424342394eaee06e13
+2d3b43adecd317a5 7217 528137076525391 c9a6748bf65f6a1584cc2c37c58193c8efcfe403c5eccfb8d63a0915788b862f
+09e2cd3e2adc3abd 5193 528137074391240 74d9397852b1cf92084603d39eda8bfa1e9b30f0fa6d1c4bc388ac2713706f50
+29842973037b3808 13389 528137075487564 2cf720c3a10d425187616c7a4eae6bb7476f3b2f516eede6152dd7982772afc0
+8d48ac10a957ac4d 7023 528137075234230 574b409e9d86ac67e044f6182a4618be68197e8f7d51a20745c6c89c91236db0
+0074714737e1df3f 4870 528137073513860 ab632079c395d12400b7bff826e0243914cf9ce176f9f9afabf8907653061da1
+0781ff5e49a2c22c 6551 528137073289571 a3215b6e77eefeeabd818c60f91dc24ea67ed66b1848baa1a738880f320431ac
+3134030adf28554a 6593 528137077804604 4bd400b199120078071aac413762cd440372a22d9aaf8215c9d71bfb1b0f416d
+0d84b64b5a69514b 4542 528137079606291 930436d12c0c81cefba782298c989c381dcdcf5951e73e22b953cd8d25002c51
+8114b36599a3d932 9724 528137073112485 1ece1b55fffbc8b7093907ebcc08b3a3f3c4047703c1ad07d23010ec4d49645b
+a5e35b1fea843a45 4101 528137085797090 d12095b08b571616135f1df8da8d050b7f7dbbda290346042595251021a5ef40
+8c8277a1f745c469 9553 528137073467647 2182aebf4ad7d290d2c6903d6a14d5715f35b24bf0a4e2f45264a810c94f7b15
+8cef11052d8227d5 4130 528137074276980 2cae8e13e758d26df33171189f295f784f0385c43021fab8b60308c5b8d103a1
+68975db0a4ceba35 210054 528137073129570 f85be69c9516ea43d659a6101ed0ddfa187eccada7c6a3df9a37544da7ee9252
+2d1afd8b79b51934 240940 528137073109091 6eeade8fe2cee8d3daa7f1733c61f27d7016e5cbf7a3b77382bb03f4ea31609c
+3134030adf28554a 6593 62 528137077804604
+0074714737e1df3f 4870 73 528137073513860
+d1500082cd38aee8 13532 54 528137075836080
+bc8b0f9481a92e33 9439 61 528137074163251
+7feb75c24f154b7c 9845 65 528137074453714
+a70889ca63073704 17313 43 528137073561481
+ffff62151a8e0a05 18308 91 528137073973183
+32cfe053446b1a88 24521 54 528137073353011
+aa75e2b328c4f38c 18964 94 528137073200428
+2d3b43adecd317a5 7217 64 528137076525391
+053732aed8837ce3 25779 52 528137073727051
+71b46325071147eb 22806 41 528137073605414
+f49b82c100cb8e31 28276 37 528137073225566
+2dd6d63bf20e9542 19456 88 528137073270354
+6134a36e0c1ef389 11198 89 528137073307951
+325726b162ae4875 21037 92 528137073160348
+7afba8ea837bd254 12586 86 528137073856204
+8d48ac10a957ac4d 7023 87 528137075234230
+8114b36599a3d932 9724 29 528137073112485
+1f3d7410d989fbd3 40224 44 528137073210782
+9744353c65a44f17 10297 61 528137073851360
+09e2cd3e2adc3abd 5193 72 528137074391240
+0d84b64b5a69514b 4542 78 528137079606291
+953da6a2468bd54c 16628 77 528137073859725
+4ac07dc3455758fd 40222 43 528137073098098
+2e051426009f3c2e 43596 47 528137073281989
+29842973037b3808 13389 62 528137075487564
+8cef11052d8227d5 4130 44 528137074276980
+39b8d869d81b2ca9 14708 53 528137073165162
+86fbba926a0a5852 11199 71 528137074231430
+8c8277a1f745c469 9553 41 528137073467647
+2ae395479caec2ee 68032 55 528137073278671
+d7b9effc09799595 33214 57 528137073248496
+98dca96197aaa44b 10947 93 528137073545823
+b00afd9aee014bab 9129 70 528137073148596
+b9b4c2209936bb9e 8777 80 528137073405359
+7c56ec6b79860604 49978 44 528137073568032
+a5e35b1fea843a45 4101 97 528137085797090
+9b284d4370cc2492 15166 99 528137073411698
+4e72f5a4d14a1018 8355 100 528137078262536
+0781ff5e49a2c22c 6551 99 528137073289571
+d5c152ddbe50931c 9281 97 528137076611657
+5a31e57a4b469f43 110297 61 528137073474829
+fbfb3ef82304e56b 120837 47 528137073121870
+5c5e66f79818ff10 98276 61 528137073146845
+e05a27b4a6498ef6 47065 51 528137073308472
+2f12143b1f9d1006 116172 57 528137073156764
+ed52e1e4d3b15e7c 139152 67 528137073105019
+68975db0a4ceba35 210054 65 528137073129570
+2d1afd8b79b51934 240940 66 528137073109091
+strict minimum lower margin 624747517/4294967296000000000
+PASS 50 alternatives, 1808492 leaves
+cases outside this tree collection ['0e399a99f2b52d28', '1b152924acd4e4b5', '2f33f68ed3409bf4', '367007155cd147fa', '4aefe3edf5d3831e', '56c29a914f824469', '68f50b35c817d8aa', '732feb0c92ab30d1', '7ec43f949b6be987', '8091261a40bd7dfd', '80fe6380ba8b19d7', '85112485842b6bcb', 'bff08416c0074b8e', 'd0cc1b25ff5c0253', 'd3b84d608f391623', 'da41eb247824a37e', 'e2a918d7b6f87440', 'e8f352b9ca532c08', 'f58f3c8e7822200e']
+PASS large
+0074714737e1df3f Q|eMID`GHo`@@@@o_GGB`?FC?Ew tree
+053732aed8837ce3 Q|fIJ?`KGo``@`?__[G@b?EC?NW tree
+0781ff5e49a2c22c Q{fIJC`KGo@@@`?o?CG@p?BK?Fg tree
+09e2cd3e2adc3abd Q|fIJ?`CGo`o?`?o_MG?p?Bc?Bw tree
+0d84b64b5a69514b QsdIJC`KG_b@B@@__OGF@?MK?Ng tree
+0e399a99f2b52d28 Q|fIJC`KG_b@B@@__OGF@?IK?Mg deletion
+1b152924acd4e4b5 Q|bIJC`KGo@@B@?__[G@`?FC?Dw deletion
+1f3d7410d989fbd3 QstIJC`KG_b@B@@__OGF@?MK?Ng tree
+29842973037b3808 QtfIJ?`KGo``@`?__[G@B?MC?FW tree
+2ae395479caec2ee Q|fIJC`KGo@_@`?w_EG?p?Bc?Bw tree
+2d1afd8b79b51934 Q|fIJC`KGo@@B@?`_[G@`?FC?Dw tree
+2d3b43adecd317a5 Q|fIIC`KGo@`@`?w_EG?p?Bc?Bw tree
+2dd6d63bf20e9542 Q|fIIC`KGo``@`?o_EG?p?Bc?Bw tree
+2e051426009f3c2e Q|fIID`K?o``@`?o_GGB`?EK?Fg tree
+2f12143b1f9d1006 Q|fIJC`KGo@_?`?w_EG?p?Bc?Bw tree
+2f33f68ed3409bf4 Q{fIJC`KG_b@B@@__OWF@?IK?Mg deletion
+3134030adf28554a Q|fIIC`KGo``@`?w_EG?p?Bc?Bw tree
+325726b162ae4875 QtfIID`GX_b@B@@__WGAp?BC?Fg tree
+32cfe053446b1a88 Q|fIID`KGo`@B@@o_GGB`?BK?Fg tree
+367007155cd147fa Q{fIJC`KG_b@A@@__[?@P?Bc?Bw deletion
+39b8d869d81b2ca9 Q|fIJ?`KGo``@`?__[G@B?EC?FW tree
+4ac07dc3455758fd Q|eIID`K?o``@`?o_GGB`?EK?Ng tree
+4aefe3edf5d3831e Q|fIID`KGo`@B@@o_GGB`?FK?Fg marked box
+4e72f5a4d14a1018 Q{fIJC`KGo@@@`?`_WG@B?MC?LW tree
+53584c2eb9183d90 Q|fIID`GX_b@A@B__WGA`?FC?Fw candidate
+56c29a914f824469 QtfIJ?`KGo``@`?__[G@b?EC?NW deletion
+5a31e57a4b469f43 Q|eMID`KGo`@B@@o_GGB`?BK?Fg tree
+5c5e66f79818ff10 Q|fIJ?oEGW_p?`?o_KG@`?Fc?Bw tree
+6134a36e0c1ef389 Q|fIJC`KGo@@B`?__KG@`?FC?Fw tree
+68975db0a4ceba35 Q|fIID`K?o``@`?o_GGB`?EK?Ng tree
+68f50b35c817d8aa Q|bIJC`KGo@@B`?__[G@`?FC?FW deletion
+71b46325071147eb Q|fIJC`KG_b@B?@__[G@p?A[?NG tree
+732feb0c92ab30d1 QtfIJ?`KGo``@`?__[G@B?MC?NW whole box
+7afba8ea837bd254 Q|fIJC`KGo@@B`?__[G@`?FC?FW tree
+7c56ec6b79860604 Q|fIJC`KGo`@@`?__[G@B?FC?FW tree
+7ec43f949b6be987 Q|eMID@WH_b@B@@o_KG@p?BK?Fg whole box
+7feb75c24f154b7c Q|eIID`GX_b@B@@__WGA`?FC?Fw tree
+8091261a40bd7dfd Q|fIID`GH_b@A@B__WGA`?FC?Fw deletion
+80fe6380ba8b19d7 QtfIID`GX_b@B@@__WGA`?FC?Fw marked box
+8114b36599a3d932 QtfIID`KGo@`@`?o_GGB`?EK?Ng tree
+85112485842b6bcb Q|fIJC`KG_b@A@@__OWF@?IK?Mg deletion
+86fbba926a0a5852 Q|bIJC`KG_b@B??__[G@p?A[?NG tree
+8c8277a1f745c469 QtfIID`GH_b@B@@__WGA`?FC?Bw tree
+8cef11052d8227d5 Q|eIID`GH_b@A@@__GWB`?FC?Ew tree
+8d48ac10a957ac4d QtfIID`KG_`@B`?__WGB`?EK?Ng tree
+953da6a2468bd54c Q|bIJC`KG_b@ABB?_OWF@?MC?Iw tree
+9744353c65a44f17 Q|eIID`GH_b@A@@__WWB`?FC?Ew tree
+98dca96197aaa44b Q{fIJC`KGo`@@`?o?KG@p?BK?Fg tree
+9b284d4370cc2492 QtfIID`KG_`@B`?__GGB`?EK?Ng tree
+a5e35b1fea843a45 Q{fIJC`KGo@@@`?o?KG@p?BK?Fg tree
+a70889ca63073704 Q|fIJC`KGo``@`?__[G@B?FC?FW tree
+aa75e2b328c4f38c Q|fIID`GX_b@B@@__WGA`?BC?Fw tree
+b00afd9aee014bab Q|fIIC`KGo@`@`?o_EG?p?Bc?Bw tree
+b9b4c2209936bb9e Q|bIJC`KGo@@B@@__[G@`?FC?Dw tree
+bc8b0f9481a92e33 QtfIID`KG_b@B@@__WGAP?]C?No tree
+bff08416c0074b8e Q|bIJC`KGo@@B@?__[G@`?FC?FW deletion
+d0cc1b25ff5c0253 Q|bIJC`KGo@@B`?__KG@`?FC?Dw deletion
+d1500082cd38aee8 Q|fIID`GH_b@B`?o_M??b?FC?FW tree
+d3b84d608f391623 Q|fIJC`KG_b@A@@__[?@P?Bc?Bw deletion
+d5c152ddbe50931c Q{fIJC`KGo`@@`?o?CG@p?BK?Fg tree
+d7b9effc09799595 Q|eIID`KGo`@B@@o_GGB`?BK?Fg tree
+da41eb247824a37e Q|eIJ?pCGO``@`?o_KG@`?Bc?Bw deletion
+e05a27b4a6498ef6 Q|bIJC`KGo@@B@?`_[G@`?FC?Dw tree
+e2a918d7b6f87440 Q|fIJC`KGo``@`?__[G@b?FC?FW whole box
+e8f352b9ca532c08 Q|bIJC`KGo@@B`?__KG@`?FC?Fw deletion
+ed52e1e4d3b15e7c Q|fIJ?`KGo``@`?__[G@B?EC?NW tree
+f49b82c100cb8e31 Q|eIID`GH_b@A@B__WWB`?FC?Ew tree
+f58f3c8e7822200e Q|bIJC`KGo@@B`?__[G@`?FC?Dw deletion
+fbfb3ef82304e56b Q|fIJC`KGo`@@`?__[G@b?FC?FW tree
+ffff62151a8e0a05 Q|fIJC`KGo@@B@@`_[G@`?FC?Dw tree
+PASS: 70 = 50 subdivided + 3 whole boxes + 2 marked + 14 deletions + 1 candidate
+PASS all N18 finite proof obligations. The mathematical argument is in PROOF.md.
