@@ -17,10 +17,12 @@ For a direct comparison of all 70 keys, see [cases.tsv](cases.tsv). The [executa
 
 ## Replay logs
 
-- [direct.log](direct.log) verifies the four installed witness archives without numerical optimization.
-- [compact.log](compact.log) records the first pass with the spectral bound and the reconstruction of the large trees.
-- [instrumented.log](instrumented.log) records the extra direct replay with compiler checks for signed overflow, invalid shifts and integer division by zero.
+| Transcript | Command | Elapsed |
+|:---|:---|---:|
+| [Direct verification](direct.log) | `WORKERS=12 bash check.sh --direct` | 1 min 53 s |
+| [Compact reconstruction](compact.log) | `WORKERS=14 bash check.sh` | 9 min 1 s |
+| [Integer arithmetic diagnostics](instrumented.log) | `WORKERS=10 bash Verification/instrumented.sh` | 1 min 58 s |
 
-The compact log records the core check before the repository reorganization. The direct and instrumented transcripts include the supplementary audits. Reproduce the instrumented check using `WORKERS=10 bash Verification/instrumented.sh` after installing the full witnesses.
+The direct run used a fresh clone from GitHub with an explicit path to the installed archive. The compact run regenerated the factors. The [instrumented run](instrumented.sh) repeated the direct route with GCC checking signed overflow, invalid shifts and integer division by zero. All three include the supplementary geometry and polynomial checks. All three reproduced the same 70 labelled records and dispositions. The times are observations on a shared machine and are not performance guarantees.
 
 The runs used little-endian Linux, GCC 15.3.0 and Python 3.12.16. Machine-specific working-directory prefixes in the transcripts are replaced by `<checkout>` or `<archive>`. Program output may differ in order, temporary names and timing. Require a zero exit status for a fresh run.

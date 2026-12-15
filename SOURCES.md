@@ -1,6 +1,6 @@
 # Methods and source provenance
 
-The proof follows the strategy of the two supplied repositories. Code paths in this note are relative to the [certificate directory](Certificates/). The linked upstream files are for provenance. A replay uses the copies and new certificates in the package.
+The proof builds on the 15- and 16-point solutions linked below. Code paths in this note are relative to the [certificate directory](Certificates/). The linked upstream files are for provenance. A replay uses the copies and new certificates in the package.
 
 ## Earlier proofs
 
