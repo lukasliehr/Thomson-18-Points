@@ -266,20 +266,3 @@ can be. Of the modules whose compilation was measured,
 [Certificates/T18](Certificates/T18) need at most 10 GiB. A complete build compiles 23,776
 modules of this repository on top of Mathlib. The unpacked modules need 5.2 GB of disk space and
 the `.lake` directory about 33 GiB.
-
-The proof was compiled in stages on a server that ran other jobs, and a complete build was not
-timed in one run. The times of the last stages were recorded: they took 421 hours of CPU time, of
-which 390 hours for the modules of `Certificates/T18/DeleteFall` and
-`Certificates/T18/DeleteHeavy`, 15 hours for the 111 modules of the last layer of the generation
-of the graphs, and 11 hours for 544 blocks of `Certificates/T18/OrderedJobs`. The files were then
-arranged in the layout of this repository, without a change to a module or to its name, and Lake
-confirmed that the build is up to date for this tree (`lake build --no-build`); only
-`Showcase.lean`, `Showcase_WithProofs.lean` and `LeanCode/T18/Theorem.lean` were compiled after
-that.
-
-## Verifying the result without Lean
-
-The folder [Certificates/Reference](Certificates/Reference) contains a second computer-assisted
-proof of the theorem, with programs in Python and C++ that verify its certificates and do not use
-Lean. It is independent of the Lean modules, and the Lean proof does not use it. See
-[Certificates/README.md](Certificates/README.md).
