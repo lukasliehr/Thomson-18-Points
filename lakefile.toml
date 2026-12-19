@@ -1,0 +1,241 @@
+name = "Thomson18Verify"
+version = "0.1.0"
+defaultTargets = ["T18", "Certificates", "Showcase", "Showcase_WithProofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.33.0"
+
+# The statement of the main theorem, with Mathlib as its only import.
+[[lean_lib]]
+name = "Showcase"
+
+# The same statement with its proof, which imports the libraries below.
+[[lean_lib]]
+name = "Showcase_WithProofs"
+
+# The reader of large hexadecimal numerals (`hex% "…"`), an elaborator that is compiled to native code.
+# It only produces `Nat` literals; the kernel checks every statement about them.
+[[lean_lib]]
+name = "CAPNumeral"
+srcDir = "LeanCode"
+precompileModules = true
+
+# Checkers for the Lean kernel and their soundness theorems (general library).
+[[lean_lib]]
+name = "CAP"
+srcDir = "LeanCode"
+globs = ["CAP.+"]
+
+# Lemmas on a natural number that packs several numbers of 64 bits.
+[[lean_lib]]
+name = "Packed"
+srcDir = "LeanCode"
+
+# The theorem for 18 points: the definitions, the analytic part, the checkers with their soundness theorems, and
+# the statements that follow from the checks of the certificates. Its modules are the files of LeanCode/T18.
+[[lean_lib]]
+name = "T18"
+srcDir = "LeanCode"
+globs = ["T18.+"]
+
+# The certificates: generated modules with exact data, checked by the kernel (`decide +kernel`). Its modules are
+# the files of Certificates/T18, which also have names `T18.…`: the folders of the first line of the list and the
+# single modules after them. This library has to stay behind `T18` in this file, because Lake assigns a module that
+# two libraries match to the library that is declared last. A module is compiled with one thread.
+[[lean_lib]]
+name = "Certificates"
+srcDir = "Certificates"
+weakLeanArgs = ["-j1"]
+globs = [
+  "T18.DeleteAlign.+", "T18.DeleteDone.+", "T18.DeleteFall.+", "T18.DeleteGroup.+", "T18.DeleteHeavy.+",
+  "T18.DeleteSeg.+", "T18.DirectJobs.+", "T18.ExtraFamilies.+", "T18.LeafJobs.+", "T18.OrderedJobs.+",
+  "T18.OrderedParts.+", "T18.OrderedReceipts.+", "T18.PriceDispatch.+", "T18.PriceParts.+", "T18.PriorReceipts.+",
+  "T18.StrongInputs.+", "T18.StrongJobs.+", "T18.StrongShape.+", "T18.Sweep.+", "T18.TreeParts.+",
+  "T18.VectorJobs.+", "T18.WholeParts.+", "PackedFixture", "T18.AnchorsBand0", "T18.AnchorsBand1",
+  "T18.AnchorsBand2", "T18.AnchorsBand3", "T18.AnchorsFreeRecords", "T18.AnchorsGapData0", "T18.AnchorsGapData1",
+  "T18.AnchorsGapData10", "T18.AnchorsGapData11", "T18.AnchorsGapData12", "T18.AnchorsGapData13",
+  "T18.AnchorsGapData2", "T18.AnchorsGapData3", "T18.AnchorsGapData4", "T18.AnchorsGapData5", "T18.AnchorsGapData6",
+  "T18.AnchorsGapData7", "T18.AnchorsGapData8", "T18.AnchorsGapData9", "T18.AnchorsKCoreC0", "T18.AnchorsKCoreC1",
+  "T18.AnchorsKCoreC2", "T18.AnchorsKCoreC3", "T18.AnchorsKCoreC4", "T18.AnchorsKCoreF0", "T18.AnchorsKCoreF1",
+  "T18.AnchorsKCoreF10", "T18.AnchorsKCoreF11", "T18.AnchorsKCoreF12", "T18.AnchorsKCoreF13", "T18.AnchorsKCoreF14",
+  "T18.AnchorsKCoreF2", "T18.AnchorsKCoreF3", "T18.AnchorsKCoreF4", "T18.AnchorsKCoreF5", "T18.AnchorsKCoreF6",
+  "T18.AnchorsKCoreF7", "T18.AnchorsKCoreF8", "T18.AnchorsKCoreF9", "T18.AnchorsKFreeData", "T18.AnchorsKShared",
+  "T18.CohortBatch", "T18.CompactData", "T18.D5MiniB057", "T18.DeleteCatalog", "T18.DeleteForestFront10240",
+  "T18.DeleteForestFront12288", "T18.DeleteForestFront14336", "T18.DeleteForestFront16384",
+  "T18.DeleteForestFront18432", "T18.DeleteForestFront19968", "T18.DeleteForestFront2048",
+  "T18.DeleteForestFront21504", "T18.DeleteForestFront3072", "T18.DeleteForestFront6144",
+  "T18.DeleteForestFront8192", "T18.DeleteForestPrefix", "T18.DeleteSecondBook", "T18.DeleteStripPilot",
+  "T18.DrawingCountAssembly", "T18.DrawingCountProofgm3", "T18.DrawingCountProofhv3", "T18.DrawingCountProofhvm3",
+  "T18.DrawingCountProofwidemd2", "T18.DrawingCountProofwidemd3", "T18.DrawingCountUnidH", "T18.DrawingCountUnigm",
+  "T18.DrawingCountUnihv", "T18.DrawingCountUnihvm", "T18.DrawingCountUniwidemd", "T18.DrawingEmbedLayer18",
+  "T18.DrawingEmbedLayer18Dict00", "T18.DrawingEmbedLayer18Dict01", "T18.DrawingEmbedLayer18Dict02",
+  "T18.DrawingEmbedLayer18Dict03", "T18.DrawingEmbedLayer18Dict04", "T18.DrawingEmbedLayer18Dict05",
+  "T18.DrawingEmbedLayer18Dict06", "T18.DrawingEmbedLayer18Dict07", "T18.DrawingEmbedLayer18Dict08",
+  "T18.DrawingEmbedLayer18Dict09", "T18.DrawingEmbedLayer18Dict10", "T18.DrawingEmbedLayer18Dict11",
+  "T18.DrawingEmbedLayer18Dict12", "T18.DrawingEmbedLayer18Dict13", "T18.DrawingEmbedLayer18Dict14",
+  "T18.DrawingEmbedLayer18Dict15", "T18.DrawingEmbedLayer18Row00", "T18.DrawingEmbedLayer18Row01",
+  "T18.DrawingEmbedLayer18Row02", "T18.DrawingEmbedLayer18Row03", "T18.DrawingEmbedLayer18Row04",
+  "T18.DrawingEmbedLayer18Row05", "T18.DrawingEmbedLayer18Row06", "T18.DrawingEmbedLayer18Row07",
+  "T18.DrawingEmbedLayer18Row08", "T18.DrawingEmbedLayer18Row09", "T18.DrawingEmbedLayer18Row10",
+  "T18.DrawingEmbedLayer18Row11", "T18.DrawingEmbedLayer18Row12", "T18.DrawingEmbedLayer18Row13",
+  "T18.DrawingEmbedLayer18Row14", "T18.DrawingEmbedLayer18Row15", "T18.DrawingEmbedLayer18Row16",
+  "T18.DrawingEmbedLayer18Row17", "T18.DrawingEmbedLayer18Row18", "T18.DrawingEmbedLayer18Row19",
+  "T18.DrawingEmbedLayer18Row20", "T18.DrawingEmbedLayer18Row21", "T18.DrawingEmbedLayer18Row22",
+  "T18.DrawingEmbedLayer18Row23", "T18.DrawingEmbedLayer18Row24", "T18.DrawingEmbedLayer18Row25",
+  "T18.DrawingEmbedLayer18Row26", "T18.DrawingEmbedLayer18Row27", "T18.DrawingEmbedLayer18Row28",
+  "T18.DrawingEmbedLayer18Row29", "T18.DrawingEmbedLayer18Row30", "T18.DrawingEmbedLayer18Row31",
+  "T18.DrawingEmbedLayer18Row32", "T18.DrawingEmbedLayer18Row33", "T18.DrawingEmbedLayer18Row34",
+  "T18.DrawingEmbedLayer18Row35", "T18.DrawingEmbedLayer18Row36", "T18.DrawingEmbedLayer18Row37",
+  "T18.DrawingEmbedLayer18Row38", "T18.DrawingEmbedLayer18Row39", "T18.DrawingEmbedLayer18Row40",
+  "T18.DrawingEmbedLayer18Row41", "T18.DrawingEmbedLayer18Row42", "T18.DrawingEmbedLayer18Row43",
+  "T18.DrawingEmbedLayer18Row44", "T18.DrawingEmbedLayer18Row45", "T18.DrawingEmbedLayer18Row46",
+  "T18.DrawingEmbedLayer18Row47", "T18.DrawingEmbedLayer18Row48", "T18.DrawingEmbedLayer18Row49",
+  "T18.DrawingEmbedLayer18Row50", "T18.DrawingEmbedLayer18Row51", "T18.DrawingEmbedLayer18Row52",
+  "T18.DrawingEmbedLayer18Row53", "T18.DrawingEmbedLayer18Row54", "T18.DrawingEmbedLayer18Row55",
+  "T18.DrawingEmbedLayer18Row56", "T18.DrawingEmbedLayer18Row57", "T18.DrawingEmbedLayer18Row58",
+  "T18.DrawingEmbedLayer18Row59", "T18.DrawingEmbedLayer18Row60", "T18.DrawingEmbedLayer18Row61",
+  "T18.DrawingEmbedLayer18Row62", "T18.DrawingEmbedLayer18Row63", "T18.DrawingEmbedLayer18Row64",
+  "T18.DrawingEmbedLayer18Row65", "T18.DrawingEmbedLayer18Row66", "T18.DrawingEmbedLayer18Row67",
+  "T18.DrawingEmbedLayer18Row68", "T18.DrawingEmbedLayer18Row69", "T18.DrawingEmbedLayer18Row70",
+  "T18.DrawingEmbedLayer18Row71", "T18.DrawingEmbedLayer18Row72", "T18.DrawingEmbedLayer18Row73",
+  "T18.DrawingEmbedLayer18Row74", "T18.DrawingEmbedLayer18Row75", "T18.DrawingEmbedLayer18Row76",
+  "T18.DrawingEmbedLayer18Row77", "T18.DrawingEmbedLayer18Row78", "T18.DrawingEmbedLayer18Row79",
+  "T18.DrawingEmbedLayer18Row80", "T18.DrawingEmbedLayer18Row81", "T18.DrawingEmbedLayer18Row82",
+  "T18.DrawingEmbedLayer18Row83", "T18.DrawingEmbedLayer18Row84", "T18.DrawingEmbedLayer18Row85",
+  "T18.DrawingEmbedLayer18Row86", "T18.DrawingEmbedLayer18Row87", "T18.DrawingEmbedLayer18Row88",
+  "T18.DrawingEmbedLayer18Row89", "T18.DrawingEmbedLayer18Row90", "T18.DrawingEmbedLayer18Row91",
+  "T18.DrawingEmbedThrough11", "T18.DrawingEmbedThrough12", "T18.DrawingEmbedThrough13",
+  "T18.DrawingEmbedThrough14Book", "T18.DrawingEmbedThrough14Part00", "T18.DrawingEmbedThrough14Part01",
+  "T18.DrawingEmbedThrough14Part02", "T18.DrawingEmbedThrough14Part03", "T18.DrawingEmbedThrough14Part04",
+  "T18.DrawingEmbedThrough15", "T18.DrawingEmbedThrough15Part00", "T18.DrawingEmbedThrough16",
+  "T18.DrawingEmbedThrough16A", "T18.DrawingEmbedThrough16B", "T18.DrawingEmbedThrough17",
+  "T18.DrawingEmbedThrough17Dict0", "T18.DrawingEmbedThrough17Dict1", "T18.DrawingEmbedThrough17Dict2",
+  "T18.DrawingEmbedThrough17Dict3", "T18.DrawingEmbedThrough17Row00", "T18.DrawingEmbedThrough17Row01",
+  "T18.DrawingEmbedThrough17Row02", "T18.DrawingEmbedThrough17Row03", "T18.DrawingEmbedThrough17Row04",
+  "T18.DrawingEmbedThrough17Row05", "T18.DrawingEmbedThrough17Row06", "T18.DrawingEmbedThrough17Row07",
+  "T18.DrawingEmbedThrough17Row08", "T18.DrawingEmbedThrough17Row09", "T18.DrawingEmbedThrough17Row10",
+  "T18.DrawingEmbedThrough17Row11", "T18.DrawingEmbedThrough17Row12", "T18.DrawingEmbedThrough17Row13",
+  "T18.DrawingEmbedThrough17Row14", "T18.DrawingEmbedThrough17Row15", "T18.DrawingEmbedThrough17Row16",
+  "T18.DrawingEmbedThrough17Row17", "T18.FactorConst", "T18.FactorLibrary", "T18.FactorRegistry",
+  "T18.FactorSparseExample", "T18.FactorTab5", "T18.FactorTab6", "T18.FactorTinyCatalog", "T18.FactorTinyCells",
+  "T18.FamilyArithmeticColumns", "T18.FamilyArithmeticIndex", "T18.FamilyArithmeticSample", "T18.FamilyColumns",
+  "T18.FamilyPilotSet", "T18.FrontierPaid17", "T18.FrontierPaid174", "T18.FrontierPaid175", "T18.GlobalBatchData",
+  "T18.GlobalFirst", "T18.GraphBoundsBernCountdH0", "T18.GraphBoundsBernCountdH1", "T18.GraphBoundsBernCountdH2",
+  "T18.GraphBoundsBernCountdH3", "T18.GraphBoundsBernCountgm0", "T18.GraphBoundsBernCountgm1",
+  "T18.GraphBoundsBernCountgm2", "T18.GraphBoundsBernCounthv0", "T18.GraphBoundsBernCounthv1",
+  "T18.GraphBoundsBernCounthv2", "T18.GraphBoundsBernCounthv2Part00", "T18.GraphBoundsBernCounthv2Part01",
+  "T18.GraphBoundsBernCounthv2Part02", "T18.GraphBoundsBernCounthv2Part03", "T18.GraphBoundsBernCounthv2Part04",
+  "T18.GraphBoundsBernCounthvm0", "T18.GraphBoundsBernCounthvm1", "T18.GraphBoundsBernCounthvm2",
+  "T18.GraphBoundsBernCounthvm2Part00", "T18.GraphBoundsBernCounthvm2Part01", "T18.GraphBoundsBernCounthvm2Part02",
+  "T18.GraphBoundsBernCounthvm2Part03", "T18.GraphBoundsBernCounthvm2Part04", "T18.GraphBoundsBernCountwidemd0",
+  "T18.GraphBoundsBernCountwidemd0Part00", "T18.GraphBoundsBernCountwidemd0Part01",
+  "T18.GraphBoundsBernCountwidemd1Part00", "T18.GraphBoundsBernCountwidemd1Part01",
+  "T18.GraphBoundsBernCountwidemd1Part02", "T18.GraphBoundsBernDXX", "T18.GraphBoundsBernPole30",
+  "T18.GraphBoundsBernPole31", "T18.GraphBoundsBernPole32", "T18.GraphBoundsBernPole33",
+  "T18.GraphBoundsBernPole70", "T18.GraphBoundsBernPole71", "T18.GraphBoundsBernPole72",
+  "T18.GraphBoundsBernPole73", "T18.GraphBoundsBernSSD", "T18.GraphBoundsBernSXX", "T18.GraphBoundsBernXXY",
+  "T18.GraphBoundsBernYYY", "T18.GraphBoundsBillD", "T18.GraphBoundsBillS", "T18.GraphBoundsBillX",
+  "T18.GraphBoundsBillY", "T18.GraphBoundsMarkedDataA", "T18.GraphBoundsMarkedDataB", "T18.GraphBoundsMarkedDataC",
+  "T18.GraphBoundsMarkedDataD", "T18.GraphBoundsMarkedDataE", "T18.GraphBoundsMarkedDataF",
+  "T18.GraphBoundsMarkedEntries", "T18.GraphBoundsMarkedTrees", "T18.GraphBoundsPoleRaw", "T18.GraphBoundsPoleUni3",
+  "T18.GraphBoundsPoleUni7", "T18.GraphBoundsRaw", "T18.HeightData", "T18.HistogramContact0",
+  "T18.HistogramContact1", "T18.HistogramContact2", "T18.HistogramContact3", "T18.HistogramContact4",
+  "T18.HistogramContact6", "T18.HistogramContact7", "T18.HistogramContact8", "T18.HistogramData",
+  "T18.HistogramDoubleC3", "T18.HistogramDoubleC3Part0", "T18.HistogramMixedDouble", "T18.HistogramMixedFree",
+  "T18.HistogramMixedFree1", "T18.HistogramMixedFree3", "T18.HistogramMixedPilot", "T18.HistogramMixedSingle",
+  "T18.HistogramOrderPilot", "T18.HistogramPilot", "T18.HistogramRouteDoubleC0", "T18.HistogramRouteDoubleC1Part0",
+  "T18.HistogramRouteDoubleC2", "T18.HistogramRouteDoubleC4Part0", "T18.HistogramRouteDoubleC5",
+  "T18.HistogramRouteDoubleC5Part0", "T18.HistogramRouteDoubleC6Part0", "T18.HistogramRouteDoubleC6Part1",
+  "T18.HistogramRouteDoubleC7", "T18.HistogramRouteDoubleC7Part0", "T18.HistogramRouteDoubleC8",
+  "T18.HistogramRouteDoubleC8Part0", "T18.HistogramRouteFreeC4", "T18.HistogramRouteFreeC4Part0",
+  "T18.HistogramRouteFreeC4Part1", "T18.HistogramRouteFreeC4Part2", "T18.HistogramRouteFreeC5",
+  "T18.HistogramRouteFreeC5Part0", "T18.HistogramRouteFreeC6", "T18.HistogramRouteFreeC6Part0",
+  "T18.HistogramRouteFreeC7", "T18.HistogramRouteFreeC7Part0", "T18.HistogramRouteFreeC8",
+  "T18.HistogramRouteFreeC8Part0", "T18.HistogramRouteFreeC8Part1", "T18.HistogramRouteFreeC8Part10",
+  "T18.HistogramRouteFreeC8Part2", "T18.HistogramRouteFreeC8Part3", "T18.HistogramRouteFreeC8Part4",
+  "T18.HistogramRouteFreeC8Part5", "T18.HistogramRouteFreeC8Part6", "T18.HistogramRouteFreeC8Part7",
+  "T18.HistogramRouteFreeC8Part8", "T18.HistogramRouteFreeC8Part9", "T18.HistogramRouteSingleC1",
+  "T18.HistogramRouteSingleC2", "T18.HistogramRouteSingleC3", "T18.HistogramRouteSingleC4",
+  "T18.HistogramRouteSingleC5", "T18.HistogramRouteSingleC6Part0", "T18.HistogramRouteSingleC7",
+  "T18.HistogramRouteSingleC8", "T18.HistogramSingleC0", "T18.HistogramWitness", "T18.LabelledData",
+  "T18.LabelledDeletionBoxChunk00", "T18.LabelledDeletionBoxChunk01", "T18.LabelledDeletionBoxChunk02",
+  "T18.LabelledDeletionBoxChunk03", "T18.LabelledDeletionBoxChunk04", "T18.LabelledDeletionBoxChunk05",
+  "T18.LabelledDeletionBoxChunk06", "T18.LabelledDeletionBoxChunk07", "T18.LabelledDeletionBoxChunk08",
+  "T18.LabelledDeletionBoxChunk09", "T18.LabelledDeletionBoxChunk10", "T18.LabelledDeletionBoxChunk11",
+  "T18.LabelledDeletionBoxChunk12", "T18.LabelledDeletionBoxChunk13", "T18.LabelledDeletionBoxChunk14",
+  "T18.LabelledDeletionBoxChunk15", "T18.LabelledDeletionBoxChunk16", "T18.LabelledDeletionBoxClasses",
+  "T18.LabelledDeletionBoxMarker", "T18.LabelledDeletionBoxMinorData", "T18.LabelledDeletionBoxRows",
+  "T18.LabelledFlipBoxChunk00", "T18.LabelledFlipBoxChunk01", "T18.LabelledFlipBoxChunk02",
+  "T18.LabelledFlipBoxChunk03", "T18.LabelledFlipBoxChunk04", "T18.LabelledFlipBoxClasses",
+  "T18.LabelledFlipBoxMinorData", "T18.LabelledFlipBoxRows", "T18.LabelledSoloAChunk00", "T18.LabelledSoloAChunk01",
+  "T18.LabelledSoloAChunk02", "T18.LabelledSoloAClasses", "T18.LabelledSoloAPairs", "T18.LabelledSoloARows",
+  "T18.LabelledSoloBChunk00", "T18.LabelledSoloBChunk01", "T18.LabelledSoloBChunk02", "T18.LabelledSoloBClasses",
+  "T18.LabelledSoloBPairs", "T18.LabelledSoloBRows", "T18.LabelledSoloCChunk00", "T18.LabelledSoloCChunk01",
+  "T18.LabelledSoloCChunk02", "T18.LabelledSoloCChunk03", "T18.LabelledSoloCChunk04", "T18.LabelledSoloCChunk05",
+  "T18.LabelledSoloCChunk06", "T18.LabelledSoloCChunk07", "T18.LabelledSoloCClasses", "T18.LabelledSoloCMarker",
+  "T18.LabelledSoloCMinorData", "T18.LabelledSoloCRows", "T18.LeafLite", "T18.LeafLitePilot", "T18.LeafOrdinary000",
+  "T18.LeafOrdinary001", "T18.LeafOrdinary002", "T18.LeafOrdinary003", "T18.LeafPilotData",
+  "T18.LeafRun3134030adf28554a", "T18.LeafRun8cef11052d8227d5", "T18.LeafRuna5e35b1fea843a45", "T18.LeafShared6",
+  "T18.LeafShared7", "T18.MarkedBoxCases", "T18.MarkedBoxNine", "T18.MarkedBoxPanels", "T18.MarkedBoxShared",
+  "T18.MarkedData", "T18.MarkedR00Data", "T18.MarkedR01Data", "T18.MarkedR02Data", "T18.MarkedR03Data",
+  "T18.MarkedR05Data", "T18.MarkedR06Data", "T18.MarkedR07Data", "T18.MarkedR08Data", "T18.MarkedR09Data",
+  "T18.MarkedR10Data", "T18.MarkedR11Data", "T18.MarkedR12Data", "T18.MarkedR13Data", "T18.MarkedR14Data",
+  "T18.MarkedR15Data", "T18.MarkedR16Data", "T18.MarkedR17Data", "T18.MarkedR18Data", "T18.MatrixData",
+  "T18.MatrixProposal", "T18.OrbitBundle0", "T18.OrbitBundle1", "T18.OrbitBundle2", "T18.OrbitG0074714737e1df3f",
+  "T18.OrderedBroadBatch00", "T18.OrderedBroadBatch01", "T18.OrderedBroadBatch02", "T18.OrderedBroadBatch03",
+  "T18.OrderedBroadTable00", "T18.OrderedBroadTable01", "T18.OrderedBroadTable02", "T18.OrderedBroadTable03",
+  "T18.OrderedBroadTable04", "T18.OrderedBulkBank", "T18.OrderedBulkDirect0", "T18.OrderedBulkDirect1",
+  "T18.OrderedBulkDirect2", "T18.OrderedBulkTrit0", "T18.OrderedBulkTrit1", "T18.OrderedBulkTrit2",
+  "T18.OrderedBulkTrit3", "T18.OrderedBulkTrit4", "T18.OrderedBulkTrit5", "T18.OrderedCentralCases00",
+  "T18.OrderedCentralCases01", "T18.OrderedCentralCases02", "T18.OrderedCentralCases03",
+  "T18.OrderedCentralTable00", "T18.OrderedCentralTable01", "T18.OrderedClosed", "T18.OrderedData",
+  "T18.OrderedEastB12_3Root", "T18.OrderedEastB12_7Root", "T18.OrderedEastB17_0Root", "T18.OrderedEastTable00",
+  "T18.OrderedLateCases00", "T18.OrderedLateCases01", "T18.OrderedLateCases02", "T18.OrderedLateCases03",
+  "T18.OrderedLateCases04", "T18.OrderedLateTable00", "T18.OrderedMiddleBatch00", "T18.OrderedMiddleBatch01",
+  "T18.OrderedMiddleBatch02", "T18.OrderedMiddleBatch03", "T18.OrderedMiddleTable00", "T18.OrderedNorthB11_7Root",
+  "T18.OrderedNorthB14_0Root", "T18.OrderedNorthB14_1Root", "T18.OrderedNorthTable00", "T18.OrderedNorthTable01",
+  "T18.OrderedPrimeB17_1Root", "T18.OrderedPrimeTable00", "T18.OrderedPrimeTable01", "T18.OrderedPrimeTable02",
+  "T18.OrderedPrimeTable03", "T18.OrderedPrimeTable04", "T18.OrderedReplacements", "T18.OrderedSampleData",
+  "T18.OrderedSmall01Batch00", "T18.OrderedSmall01Batch01", "T18.OrderedSmall01Batch02",
+  "T18.OrderedSmall01Batch03", "T18.OrderedSmall01Table00", "T18.OrderedSmall01Table01",
+  "T18.OrderedSmall02Batch00", "T18.OrderedSmall02Batch01", "T18.OrderedSmall02Batch02",
+  "T18.OrderedSmall02Table00", "T18.OrderedSmall02Table01", "T18.OrderedSmall03Batch00",
+  "T18.OrderedSmall03Batch01", "T18.OrderedSmall03Table00", "T18.OrderedSmall03Table01",
+  "T18.OrderedSmall04Batch00", "T18.OrderedSmall04Batch01", "T18.OrderedSmall04Table00",
+  "T18.OrderedSmall04Table01", "T18.OrderedSmall05Batch00", "T18.OrderedSmall05Batch01",
+  "T18.OrderedSmall05Batch02", "T18.OrderedSmall05Batch03", "T18.OrderedSmall05Table00",
+  "T18.OrderedSmall05Table01", "T18.OrderedSmall05Table02", "T18.OrderedSmall06Batch00",
+  "T18.OrderedSmall06Batch01", "T18.OrderedSmall06Table00", "T18.OrderedSmall06Table01",
+  "T18.OrderedSmall06Table02", "T18.OrderedSmall07Batch00", "T18.OrderedSmall07Batch01",
+  "T18.OrderedSmall07Batch02", "T18.OrderedSmall07Batch03", "T18.OrderedSmall07Table00",
+  "T18.OrderedSmall07Table01", "T18.OrderedSmall07Table02", "T18.OrderedSmall07Table03",
+  "T18.OrderedSmall07Table04", "T18.OrderedSmall08Batch00", "T18.OrderedSmall08Batch01",
+  "T18.OrderedSmall08Batch02", "T18.OrderedSmall08Batch03", "T18.OrderedSmall08Table00",
+  "T18.OrderedSmall08Table01", "T18.OrderedSmall08Table02", "T18.OrderedSmall08Table03",
+  "T18.OrderedSmall08Table04", "T18.OrderedSmall09Batch00", "T18.OrderedSmall09Batch01",
+  "T18.OrderedSmall09Batch02", "T18.OrderedSmall09Batch03", "T18.OrderedSmall09Table00",
+  "T18.OrderedSmall09Table01", "T18.OrderedSmall09Table02", "T18.OrderedSmall09Table03",
+  "T18.OrderedSmall09Table04", "T18.OrderedSmall10Batch00", "T18.OrderedSmall10Batch01",
+  "T18.OrderedSmall10Batch02", "T18.OrderedSmall10Batch03", "T18.OrderedSmall10Table00",
+  "T18.OrderedSmall10Table01", "T18.OrderedSmall10Table02", "T18.OrderedSmall10Table03",
+  "T18.OrderedSmall11Batch00", "T18.OrderedSmall11Batch01", "T18.OrderedSmall11Batch02",
+  "T18.OrderedSmall11Batch03", "T18.OrderedSmall11Table00", "T18.OrderedSmall12Batch00",
+  "T18.OrderedSmall12Batch01", "T18.OrderedSmall12Batch02", "T18.OrderedSmall12Batch03",
+  "T18.OrderedSmall12Table00", "T18.OrderedSmall12Table01", "T18.OrderedSmall13Batch00",
+  "T18.OrderedSmall13Batch01", "T18.OrderedSmall13Batch02", "T18.OrderedSmall13Table00",
+  "T18.OrderedSmall13Table01", "T18.OrderedSmall13Table02", "T18.OrderedSpanBank", "T18.OrderedSpanInputs",
+  "T18.OrderedTinyBank", "T18.OrderedTinyCells", "T18.OrderedTinyInputs", "T18.OrderedTinyRoll",
+  "T18.OrderedTinyTailOriginal", "T18.OrderedTinyTailRelabeled", "T18.OrderedTinyTailReused",
+  "T18.OrderedUpperCases00", "T18.OrderedUpperCases01", "T18.OrderedUpperCases02", "T18.OrderedUpperCases03",
+  "T18.OrderedUpperTable00", "T18.OrderedUpperTable01", "T18.OrderedUpperTable02", "T18.OrderedUpperTable03",
+  "T18.OrderedUpperTable04", "T18.OrderedUpperTable05", "T18.OrderedWestB15_1Root", "T18.OrderedWestB16_0Root",
+  "T18.OrderedWestB21_2Root", "T18.OrderedWestTable00", "T18.OrderedWestTable01", "T18.OrderedWideAA",
+  "T18.OrderedWideAB", "T18.OrderedWideAC", "T18.OrderedWideAD", "T18.OrderedWideAE", "T18.OrderedWideAF",
+  "T18.OrderedWideAG", "T18.OrderedWideAH", "T18.OrderedWideAI", "T18.PermOfferP00", "T18.PermOfferP01",
+  "T18.PermOfferP02", "T18.PermPriceP00", "T18.PermPriceP01", "T18.PermPriceP02", "T18.PermTrialP02",
+  "T18.PriceCore", "T18.QueueData", "T18.QueueFinalData", "T18.ShortProposals", "T18.SpanBank", "T18.SpanChecks",
+  "T18.StrongArchive", "T18.StrongJoined31", "T18.StrongJoined38", "T18.StrongJoined43", "T18.StrongJoined45",
+  "T18.StrongShape", "T18.TreeRoots", "T18.VectorBalanced", "T18.VectorFinal", "T18.WholeRef"
+]

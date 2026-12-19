@@ -1,0 +1,33 @@
+{
+  "challenge_module": "Showcase",
+  "solution_module": "Showcase_WithProofs",
+  "theorem_names": [
+    "Thomson18Points.thomson_18_points"
+  ],
+  "definition_names": [
+    "Thomson18Points.Point",
+    "Thomson18Points.IsConfiguration",
+    "Thomson18Points.E",
+    "Thomson18Points.Congruent",
+    "Thomson18Points.IsUniqueMinimizer",
+    "Thomson18Points.X",
+    "Thomson18Points.rotoreflection",
+    "Thomson18Points.reflection",
+    "Thomson18Points.symmetry",
+    "Thomson18Points.IsSymmetry",
+    "Thomson18Points.HasSymmetryGroupD4d",
+    "Thomson18Points.edges",
+    "Thomson18Points.triangles",
+    "Thomson18Points.IsFace",
+    "Thomson18Points.IsPolyhedron",
+    "Thomson18Points.a₀",
+    "Thomson18Points.b₀",
+    "Thomson18Points.E₀"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

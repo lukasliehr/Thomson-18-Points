@@ -1,0 +1,36 @@
+import T18.DeleteSlices
+import CAPNumeral.Hex
+
+/-! Deferred roots 155086 through 155086 of forest segment 75 (1 roots,
+walk cost 373). The reply dictionary serves this chunk only. -/
+noncomputable section
+namespace Thomson18.Deletion.Images.Fall.S075.C169
+open CAP CAP.Enum
+
+set_option Elab.async false
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+set_option profiler true
+set_option profiler.threshold 2000
+
+def table : Book := ⟨13,hex% "17fe4154702122140540a00d70145427a000b805d08124619e0185056add051e22091a53bcc38a44e441605314a43a4154702122140540a00d70145427a000b805d001ac30a2b228a9705e740203684a78c18a40c8f4ac0e3090903d4154702122140540a00d70145427a000b80590812f3ac30729a341045030d10320b489ca89de12190568dde05b4154702122140540a00d70145427a0003805d080aa3b8105bd8932023234510314e12570419e788c812b7890574154702122140540a00d70144427a000b805d0816c13891835064854029c6f62c0e542253a4481b42f310f34584154702122140540a00d70141427a000b805d080000000000000000000000000000000000000000000000023fe4154702122140540a00d70141427a000b805d000000000000000000000000000000000000000000000000023fe4154702122140540a00d70141427a000b8059080433b20402c2a4352e899e51b4243394829de2032114ac0a8d04154702122140540a00d70141427a0003805d081481458609de480c0d595c971d21234710414c120cf596e2dab4154702022140540a00d70141427a000b815d000000000000000000000000000000000000000000000000017fe4154502122140540a00d70145427a000b805d080000000000000000000000000000000000000000000000023fe4154502122140540a00d70145427a000b805d00000000000000000000000000000000000000000000000001ffe4154502122140540a00d70144427a000b805d08"⟩
+theorem valid : Flexible.accepted table Whole.census = true := by decide +kernel
+
+def data0 : Packet := ⟨1,hex% "64154702122140540a00d70145437a000b815d08"⟩
+theorem hit0 : Packet.valid table data0 = true := by decide +kernel
+
+def packets : List Packet := [data0]
+
+private theorem single (r : Packet) (h : Packet.valid table r = true) :
+    Packet.Checked table [r] :=
+  fun _ mem => (congrArg (Packet.valid table) (List.mem_singleton.mp mem)).trans h
+
+theorem pass : Packet.Checked table packets :=
+  (single data0 hit0)
+
+def current := packets.flatMap Packet.keys
+theorem size : current.length = 1 := by decide +kernel
+theorem done : Done Whole.census current := pass.complete valid
+
+#print axioms done
+end Thomson18.Deletion.Images.Fall.S075.C169

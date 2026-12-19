@@ -1,0 +1,38 @@
+# Lean build output and downloaded dependencies
+.lake/
+
+# LaTeX build output
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Local files
+__pycache__/
+.DS_Store
+
+# Data modules of the certificates, unpacked from the .lean.xz files by Certificates/unpack.py.
+# (The modules of the other folders of Certificates/T18 are stored as they are, and they are tracked.)
+/Certificates/PackedFixture.lean
+/Certificates/T18/*.lean
+/Certificates/T18/DeleteHeavy/**/*.lean
+/Certificates/T18/DeleteSeg/**/*.lean
+/Certificates/T18/DirectJobs/**/*.lean
+/Certificates/T18/ExtraFamilies/**/*.lean
+/Certificates/T18/LeafJobs/**/*.lean
+/Certificates/T18/OrderedJobs/**/*.lean
+/Certificates/T18/OrderedParts/**/*.lean
+/Certificates/T18/PriceDispatch/**/*.lean
+/Certificates/T18/PriceParts/**/*.lean
+/Certificates/T18/StrongInputs/**/*.lean
+/Certificates/T18/StrongJobs/**/*.lean
+/Certificates/T18/Sweep/**/*.lean
+/Certificates/T18/TreeParts/**/*.lean
+/Certificates/T18/VectorJobs/**/*.lean
+/Certificates/T18/WholeParts/**/*.lean
+/Certificates/**/*.lean.part

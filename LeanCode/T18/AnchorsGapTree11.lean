@@ -1,0 +1,32 @@
+import T18.AnchorsGapData11
+import T18.GraphBoundsBernTransfer
+
+/-! Prove both entrywise lower bounds and verify all 6 leaves. -/
+namespace Thomson18.Anchors.Gap11
+set_option maxRecDepth 100000
+set_option maxHeartbeats 8000000
+set_option Elab.async false
+
+open CAP CAP.Bernstein Thomson18.Crossing.Bern
+noncomputable def cfg : Compression := ⟨176,18446744073709552281,10862074460540819214369914499418843850558015397139833823701795293738389605449728,15⟩
+noncomputable def small := slim p cfg
+
+private theorem cap : Capacity p cfg := capacity (by decide +kernel)
+private theorem checkX : (rootOk p (pack p xs) &&
+    dominates p cfg (rootX p (pack p xs)) shortX) = true := by decide +kernel
+private theorem checkY : (rootOk p (pack p ys) &&
+    dominates p cfg (rootX p (pack p ys)) shortY) = true := by decide +kernel
+
+theorem rx : rootOk p (pack p xs) = true := (Bool.and_eq_true_iff.mp checkX).1
+theorem ry : rootOk p (pack p ys) = true := (Bool.and_eq_true_iff.mp checkY).1
+private theorem pre : Pre p := (rootOk_eq p (pack p xs) rx).1
+
+private theorem node : Safe small shortX
+      shortY :=
+  valid_safe small cap.pre (.split 1 (.split 0 (.split 1 (.leaf 1 0) (.leaf 1 0)) (.split 1 (.leaf 1 0) (.leaf 1 0))) (.split 0 (.leaf 863716 4901) (.leaf 1 0))) shortX
+      shortY (by decide +kernel)
+
+theorem safe : Safe p (rootX p (pack p xs)) (rootX p (pack p ys)) :=
+  expand_safe pre cap (Bool.and_eq_true_iff.mp checkX).2 (Bool.and_eq_true_iff.mp checkY).2 node
+#print axioms safe
+end Thomson18.Anchors.Gap11

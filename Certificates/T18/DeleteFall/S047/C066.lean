@@ -1,0 +1,63 @@
+import T18.DeleteSlices
+import CAPNumeral.Hex
+
+/-! Deferred roots 98281 through 98302 of forest segment 47 (9 roots,
+walk cost 2085). The reply dictionary serves this chunk only. -/
+noncomputable section
+namespace Thomson18.Deletion.Images.Fall.S047.C066
+open CAP CAP.Enum
+
+set_option Elab.async false
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+set_option profiler true
+set_option profiler.threshold 2000
+
+def table : Book := ⟨26,hex% "1bfe5158112021100520a40a85548526a00aa84e8200000000000000000000000000000000000000000000000017fe5158112021100520a40a8554152ea00aa84e8200000000000000000000000000000000000000000000000017fe5158112021100520a40a8554142ea00aa84e820000000000000000000000000000000000000000000000001bfe5158112021100520a00a8554852ea01aa84ea000000000000000000000000000000000000000000000000023fe5158112021100520a00a8554852aa01aa84ea00000000000000000000000000000000000000000000000001bfe5150112021100520a00a8554852ea01aa84ea000000000000000000000000000000000000000000000000023fe5150112021100520a00a8554852aa01aa84ea00000000000000000000000000000000000000000000000001ffe5118112021108520a40a855c8128a00aa14aa200000000000000000000000000000000000000000000000023fe5118112021108520a40a855c810e800aa14aa200a311a0c8a90b790e04b82d5b4e20310a1a4ae89a0f091cd92b5118112021108520a40a855c810e200aa14aa200000000000000000000000000000000000000000000000017fe5118112021100520a40a8554952ea01aa84e8000a3685e28022472cca49d884ada7784c4180458a20c72a9f40b5118112021100520a40a8554852ea01aa84ea000442b62e82143580e14b0cf6ac0c708e91a8a17c11121bb48575118112021100520a40a8554852ea01aa04ea000c2515a0605678a1e91ba04384a26ad2f2191170070531448785118112021100520a40a8554852e201aa84ea000f11188d5b86f040295150c8190a601632062e1352f29c6806f5118112021100520a00a8554952ea01aa84e8001cb3a40a0bc501c50c311a5321510920c715e3008e95b4974705118112021100520a00a8554852ea01aa84ea000a269203781c189967429893b569784a200c868b99042b334465118112021100520840a8554852ea01aa84ea001cb3a40a0bc501c50c311a5321510920c715e3008e95b67f41f5118112020100520a40a8554852ea01aa84ea00082815a1701e38a5683b1463bd2b688a1310607451062a33c2c5118110021100520a40a8554852ea01aa84ea0000a49dcb899e5410238344c58d2d1019079dca418812c5034435110112021100520a40a8554852ea01aa84ea0008279626685c080d483ad2c69de9580450906c744d0521d2d475110112021100520a40a8554852ea01aa04ea000000000000000000000000000000000000000000000000023fe5110112021100520a40a8554852e801aa84ea0000a49dcb899e5410238344c58d2d1019079dca418812c755cf85110112021100520a40a8554852e201aa84ea000000000000000000000000000000000000000000000000023fe5110112021100520a00a8554952ea01aa84e8000000000000000000000000000000000000000000000000023fe5110112021100520a00a8554852ea01aa84ea000000000000000000000000000000000000000000000000023fe5110112020100520a40a8554852ea01aa84ea00"⟩
+def reply (i : ℕ) : Bool := frcN (table.word i) (Flexible.ticket Whole.census)
+theorem v : allBelow reply 0 = true := by decide +kernel
+theorem v0 : allBelow (fun i => reply (0+i)) 25 = true := by decide +kernel
+theorem v25 : allBelow (fun i => reply (25+i)) 1 = true := by decide +kernel
+theorem valid : Flexible.accepted table Whole.census = true :=
+  show allBelow reply 26 = true from
+  (Slices.join 25 1 26 rfl (Slices.join 0 25 25 rfl v v0) v25)
+
+def data0 : Packet := ⟨1,hex% "65118112021108520a40a855d8126a01ae10aaa0"⟩
+theorem hit0 : Packet.valid table data0 = true := by decide +kernel
+
+def data1 : Packet := ⟨1,hex% "65118112021108520a40a855dc126a01ae102aa0"⟩
+theorem hit1 : Packet.valid table data1 = true := by decide +kernel
+
+def data2 : Packet := ⟨2,hex% "85118112021108520a40a8554852ea01aa14ea2065118112021108520a40a8554952ea01aa14e820"⟩
+theorem hit2 : Packet.valid table data2 = true := by decide +kernel
+
+def data3 : Packet := ⟨1,hex% "65118112021108520a40a855c852ea01aa14aa20"⟩
+theorem hit3 : Packet.valid table data3 = true := by decide +kernel
+
+def data4 : Packet := ⟨1,hex% "55118112021108520a40a855c812ea01aa14aaa0"⟩
+theorem hit4 : Packet.valid table data4 = true := by decide +kernel
+
+def data5 : Packet := ⟨1,hex% "75118112021108520a40a855d812ea01aa10aaa0"⟩
+theorem hit5 : Packet.valid table data5 = true := by decide +kernel
+
+def data6 : Packet := ⟨1,hex% "65158112021100520a40a8554952ea01aa84e820"⟩
+theorem hit6 : Packet.valid table data6 = true := by decide +kernel
+
+def data7 : Packet := ⟨1,hex% "75158112021100520a40a8554852ea01aa84ea20"⟩
+theorem hit7 : Packet.valid table data7 = true := by decide +kernel
+
+def packets : List Packet := [data0,data1,data2,data3,data4,data5,data6,data7]
+
+private theorem single (r : Packet) (h : Packet.valid table r = true) :
+    Packet.Checked table [r] :=
+  fun _ mem => (congrArg (Packet.valid table) (List.mem_singleton.mp mem)).trans h
+
+theorem pass : Packet.Checked table packets :=
+  ((single data0 hit0).append ((single data1 hit1).append ((single data2 hit2).append ((single data3 hit3).append ((single data4 hit4).append ((single data5 hit5).append ((single data6 hit6).append (single data7 hit7))))))))
+
+def current := packets.flatMap Packet.keys
+theorem size : current.length = 9 := by decide +kernel
+theorem done : Done Whole.census current := pass.complete valid
+
+#print axioms done
+end Thomson18.Deletion.Images.Fall.S047.C066

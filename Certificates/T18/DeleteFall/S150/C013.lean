@@ -1,0 +1,72 @@
+import T18.DeleteSlices
+import CAPNumeral.Hex
+
+/-! Deferred roots 308712 through 308816 of forest segment 150 (15 roots,
+walk cost 1997). The reply dictionary serves this chunk only. -/
+noncomputable section
+namespace Thomson18.Deletion.Images.Fall.S150.C013
+open CAP CAP.Enum
+
+set_option Elab.async false
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+set_option profiler true
+set_option profiler.threshold 2000
+
+def table : Book := ⟨29,hex% "17fe495c70a021100500a82a00f4aa370002d000b480017288828cc259e0d63e290944f20cee030c95b5488446d079495c70a021100500a82a00f4aa370002c000b4818d4094b1be0e890272a4c03a5488458d13c811996e2838208b495c70a021100500a82a00f4aa270002d000b480000000000000000000000000000000000000000000000023fe495c70a021100500a82a00f4aa270002c000b48000000000000000000000000000000000000000000000001ffe495c70a001100500a8aa00f0aa370002d000b480000000000000000000000000000000000000000000000023fe495c70a001100500a8aa00f0aa370002c000b4822b1a1ca63cd0394440a40d8a14d02e0c138e9311e518587427495c70a001100500a0aa00f4aa370002d000b48147695692320f8984e08c083a5047a9b16020672c45186a1da9495c70a001100500a0aa00f4a8370002d000b48185145e65b94d4850021c70701aa445693944c80c2f312d9d13495c70a001100500a0aa00f0aa370002d000b480000000000000000000000000000000000000000000000013fe495c30a120100500a82a00f42a370400f401c0818d1a9e88b96629c820a410581aa8452e130c8395e418583444495c30a12010050088aa00f42a370400f401c0800469c4908cca2b9717b20820466788a8601c93c14d5c644882495c300120100500a8aa00d4aa370405a0017480000000000000000000000000000000000000000000000023fe495c300120100500a8aa00d0aa370405a001748000000000000000000000000000000000000000000000001bfe495c300120100500a8a200f4aa370415a0017480ce508a40b4ec42d3178e0020470520cf29d316b04e580e943c495c300120100500a8a200f4aa370405a001748000000000000000000000000000000000000000000000001bfe495c300120100500a88a00f4aa370415a0017480000000000000000000000000000000000000000000000017fe495c300120100500a88a00f4aa370405a0017481ac13ce171a25801432256849dcb8c025101aa40c8f61a9f83d495c300120100500a0aa00f4aa370405a0017480000000000000000000000000000000000000000000000023fe495c300120100500a0aa00d4aa370405a0017480000000000000000000000000000000000000000000000017fe495c30012010050088aa00f4aa370405a0017480486102601c6e4b5517ae052046833c453c14c039316ad1190f495c30012010050088aa00f0aa370405a00174804562c64301417a60d72227094e323dc93080b831b1428ecd39495470a001100500a8aa00f4a8370002d000b480000000000000000000000000000000000000000000000023fe495470a001100500a0aa00f4a8370002d000b481e90ada68ba0851c821940c5a62a681c7820cc114647854e0444954302120100500a88a00f4aa370415a0017400000000000000000000000000000000000000000000000023fe4954300120100500a8aa00d4aa370405a0017480000000000000000000000000000000000000000000000023fe4954300120100500a8a200f4aa370405a0017480854456260da0705e73260a704a74ada013c838454c3224d05c095c70a021100500a82a00f4aa370002d000b481ea09e2c7412b414441980d6aa2b0311049dc231065787cc498095c70a021100500a82a00f4aa370002c000b480000000000000000000000000000000000000000000000023fe095c70a021100500282a00f4aa370002d000b48"⟩
+def reply (i : ℕ) : Bool := frcN (table.word i) (Flexible.ticket Whole.census)
+theorem v : allBelow reply 0 = true := by decide +kernel
+theorem v0 : allBelow (fun i => reply (0+i)) 25 = true := by decide +kernel
+theorem v25 : allBelow (fun i => reply (25+i)) 4 = true := by decide +kernel
+theorem valid : Flexible.accepted table Whole.census = true :=
+  show allBelow reply 29 = true from
+  (Slices.join 25 4 29 rfl (Slices.join 0 25 25 rfl v v0) v25)
+
+def data0 : Packet := ⟨2,hex% "8495c302020100500a8aa00f4aa370417a0017487495c30a020100500a8aa00f4aa370413a401548"⟩
+theorem hit0 : Packet.valid table data0 = true := by decide +kernel
+
+def data1 : Packet := ⟨1,hex% "6495c30a120100500a8aa00f4aa370400f411c08"⟩
+theorem hit1 : Packet.valid table data1 = true := by decide +kernel
+
+def data2 : Packet := ⟨3,hex% "7495c30a120100500a88200f4aa370411f402ac08495c30a121100500a88200f4aa370410f402ac07495c302120100500a8aa00f4aa370400f415c08"⟩
+theorem hit2 : Packet.valid table data2 = true := by decide +kernel
+
+def data3 : Packet := ⟨1,hex% "7495c302120100500a8aa00f4aa370415a001748"⟩
+theorem hit3 : Packet.valid table data3 = true := by decide +kernel
+
+def data4 : Packet := ⟨1,hex% "7495c302120100500a8aa00f4aa370415e000748"⟩
+theorem hit4 : Packet.valid table data4 = true := by decide +kernel
+
+def data5 : Packet := ⟨2,hex% "7495c70a020100500a8aa00f4aa370012a4115488495c302120108500a8aa00f4aa3704007415608"⟩
+theorem hit5 : Packet.valid table data5 = true := by decide +kernel
+
+def data6 : Packet := ⟨1,hex% "6495c70a021100500a8aa00f4aa370012d000b48"⟩
+theorem hit6 : Packet.valid table data6 = true := by decide +kernel
+
+def data7 : Packet := ⟨1,hex% "7495c70a021100500a8aa00f4aa370012e000748"⟩
+theorem hit7 : Packet.valid table data7 = true := by decide +kernel
+
+def data8 : Packet := ⟨1,hex% "6495c70a020100500a8aa00f4aa370013e000748"⟩
+theorem hit8 : Packet.valid table data8 = true := by decide +kernel
+
+def data9 : Packet := ⟨1,hex% "7495c70a020100500a8aa00f4aa370013a001748"⟩
+theorem hit9 : Packet.valid table data9 = true := by decide +kernel
+
+def data10 : Packet := ⟨1,hex% "7495c70a020100500a8aa00f4aa370013a401548"⟩
+theorem hit10 : Packet.valid table data10 = true := by decide +kernel
+
+def packets : List Packet := [data0,data1,data2,data3,data4,data5,data6,data7,data8,data9,data10]
+
+private theorem single (r : Packet) (h : Packet.valid table r = true) :
+    Packet.Checked table [r] :=
+  fun _ mem => (congrArg (Packet.valid table) (List.mem_singleton.mp mem)).trans h
+
+theorem pass : Packet.Checked table packets :=
+  ((single data0 hit0).append ((single data1 hit1).append ((single data2 hit2).append ((single data3 hit3).append ((single data4 hit4).append ((single data5 hit5).append ((single data6 hit6).append ((single data7 hit7).append ((single data8 hit8).append ((single data9 hit9).append (single data10 hit10)))))))))))
+
+def current := packets.flatMap Packet.keys
+theorem size : current.length = 15 := by decide +kernel
+theorem done : Done Whole.census current := pass.complete valid
+
+#print axioms done
+end Thomson18.Deletion.Images.Fall.S150.C013

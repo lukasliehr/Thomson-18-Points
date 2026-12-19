@@ -1,0 +1,380 @@
+import T18.DeleteJoin
+import T18.DeleteSeg.S085
+import T18.DeleteFall.S085.C000
+import T18.DeleteHeavy.S085.R174087
+import T18.DeleteFall.S085.C002
+import T18.DeleteHeavy.S085.R174091
+import T18.DeleteHeavy.S085.R174092
+import T18.DeleteFall.S085.C005
+import T18.DeleteHeavy.S085.R174133
+import T18.DeleteFall.S085.C007
+import T18.DeleteHeavy.S085.R174135
+import T18.DeleteFall.S085.C009
+import T18.DeleteHeavy.S085.R174413
+import T18.DeleteHeavy.S085.R174414
+import T18.DeleteFall.S085.C012
+import T18.DeleteHeavy.S085.R174442
+import T18.DeleteFall.S085.C014
+import T18.DeleteHeavy.S085.R174451
+import T18.DeleteFall.S085.C016
+import T18.DeleteHeavy.S085.R174470
+import T18.DeleteFall.S085.C018
+import T18.DeleteHeavy.S085.R174482
+import T18.DeleteFall.S085.C020
+import T18.DeleteHeavy.S085.R174572
+import T18.DeleteFall.S085.C022
+import T18.DeleteHeavy.S085.R174830
+import T18.DeleteFall.S085.C024
+import T18.DeleteHeavy.S085.R174861
+import T18.DeleteFall.S085.C026
+import T18.DeleteHeavy.S085.R174915
+import T18.DeleteFall.S085.C028
+import T18.DeleteHeavy.S085.R174932
+import T18.DeleteFall.S085.C030
+import T18.DeleteHeavy.S085.R174944
+import T18.DeleteHeavy.S085.R174945
+import T18.DeleteFall.S085.C033
+import T18.DeleteHeavy.S085.R174971
+import T18.DeleteHeavy.S085.R174972
+import T18.DeleteHeavy.S085.R174973
+import T18.DeleteFall.S085.C037
+import T18.DeleteHeavy.S085.R174977
+import T18.DeleteFall.S085.C039
+import T18.DeleteHeavy.S085.R174986
+import T18.DeleteHeavy.S085.R174987
+import T18.DeleteHeavy.S085.R174988
+import T18.DeleteFall.S085.C043
+import T18.DeleteHeavy.S085.R175022
+import T18.DeleteFall.S085.C045
+import T18.DeleteHeavy.S085.R175033
+import T18.DeleteFall.S085.C047
+import T18.DeleteHeavy.S085.R175083
+import T18.DeleteFall.S085.C049
+import T18.DeleteHeavy.S085.R175115
+import T18.DeleteHeavy.S085.R175116
+import T18.DeleteFall.S085.C052
+import T18.DeleteHeavy.S085.R175143
+import T18.DeleteHeavy.S085.R175144
+import T18.DeleteFall.S085.C055
+import T18.DeleteHeavy.S085.R175153
+import T18.DeleteHeavy.S085.R175154
+import T18.DeleteHeavy.S085.R175155
+import T18.DeleteFall.S085.C059
+import T18.DeleteHeavy.S085.R175160
+import T18.DeleteHeavy.S085.R175161
+import T18.DeleteFall.S085.C062
+import T18.DeleteHeavy.S085.R175218
+import T18.DeleteFall.S085.C064
+import T18.DeleteHeavy.S085.R175226
+import T18.DeleteFall.S085.C066
+import T18.DeleteHeavy.S085.R175232
+import T18.DeleteFall.S085.C068
+import T18.DeleteHeavy.S085.R175239
+import T18.DeleteHeavy.S085.R175240
+import T18.DeleteFall.S085.C071
+import T18.DeleteHeavy.S085.R175244
+import T18.DeleteFall.S085.C073
+import T18.DeleteHeavy.S085.R175290
+import T18.DeleteFall.S085.C075
+import T18.DeleteHeavy.S085.R175293
+import T18.DeleteFall.S085.C077
+import T18.DeleteHeavy.S085.R175295
+import T18.DeleteFall.S085.C079
+import T18.DeleteHeavy.S085.R175314
+import T18.DeleteFall.S085.C081
+import T18.DeleteHeavy.S085.R175318
+import T18.DeleteFall.S085.C083
+import T18.DeleteHeavy.S085.R175323
+import T18.DeleteFall.S085.C085
+import T18.DeleteHeavy.S085.R175325
+import T18.DeleteFall.S085.C087
+import T18.DeleteHeavy.S085.R175368
+import T18.DeleteFall.S085.C089
+import T18.DeleteHeavy.S085.R175533
+import T18.DeleteFall.S085.C091
+import T18.DeleteHeavy.S085.R175535
+import T18.DeleteFall.S085.C093
+import T18.DeleteHeavy.S085.R175546
+import T18.DeleteFall.S085.C095
+import T18.DeleteHeavy.S085.R175716
+import T18.DeleteFall.S085.C097
+import T18.DeleteHeavy.S085.R175988
+import T18.DeleteHeavy.S085.R175989
+import T18.DeleteFall.S085.C100
+import T18.DeleteHeavy.S085.R175994
+import T18.DeleteFall.S085.C102
+import T18.DeleteHeavy.S085.R176009
+import T18.DeleteHeavy.S085.R176010
+import T18.DeleteHeavy.S085.R176012
+import T18.DeleteFall.S085.C106
+import T18.DeleteHeavy.S085.R176015
+import T18.DeleteHeavy.S085.R176016
+import T18.DeleteFall.S085.C109
+import T18.DeleteHeavy.S085.R176018
+import T18.DeleteHeavy.S085.R176019
+import T18.DeleteHeavy.S085.R176020
+import T18.DeleteFall.S085.C113
+import T18.DeleteHeavy.S085.R176109
+import T18.DeleteFall.S085.C115
+import T18.DeleteHeavy.S085.R176114
+import T18.DeleteFall.S085.C117
+import T18.DeleteHeavy.S085.R176116
+import T18.DeleteHeavy.S085.R176117
+import T18.DeleteFall.S085.C120
+
+/-! The deferred roots of forest segment 85 are solved: 121 pieces in discovery order. -/
+noncomputable section
+namespace Thomson18.Deletion.Images.Final.S085
+set_option Elab.async false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+theorem residual : Forest.Seg.S085.todo =
+    (Fall.S085.C000.current ++
+    ([0x6954302020140500a00e829caa354216a805588] ++
+    (Fall.S085.C002.current ++
+    ([0x6954302020140500a00e829caa354217a001788] ++
+    ([0x6954302020140500a00e829caa354217c000f88] ++
+    (Fall.S085.C005.current ++
+    ([0x6954302120140500a00e829caa354214a805588] ++
+    (Fall.S085.C007.current ++
+    ([0x6954302120140500a00e829caa354215a801588] ++
+    (Fall.S085.C009.current ++
+    ([0x695410a221140500a00e829caa35400aa818588] ++
+    ([0x695410a220140500a00e829caa35400aa819588] ++
+    (Fall.S085.C012.current ++
+    ([0x695410a221140500a00e829caa35401a5002b88] ++
+    (Fall.S085.C014.current ++
+    ([0x695410a220140500a00e829caa35401b4002f88] ++
+    (Fall.S085.C016.current ++
+    ([0x695430a220140500a00e829caa354002f813408] ++
+    (Fall.S085.C018.current ++
+    ([0x695430a220140500a00e829caa354013c000f88] ++
+    (Fall.S085.C020.current ++
+    ([0x6954502220140500a40e829caa35001aa815580] ++
+    (Fall.S085.C022.current ++
+    ([0x6994502221140520a00e829caa2c0c15400aa90] ++
+    (Fall.S085.C024.current ++
+    ([0x699450a221140520a00e829c822c0c05520aa90] ++
+    (Fall.S085.C026.current ++
+    ([0x699450a221140500a00e829c822c2c05520aa90] ++
+    (Fall.S085.C028.current ++
+    ([0x699450a221140500a00e829caa2c200a5102b88] ++
+    (Fall.S085.C030.current ++
+    ([0x699450a221140500a00e829caa2c2808190aa88] ++
+    ([0x699450a221140500a00e829caa2c280a1902a88] ++
+    (Fall.S085.C033.current ++
+    ([0x69d450a221140500a00e829c0a0554185945420] ++
+    ([0x69d450a221140500a00e829c020554185945520] ++
+    ([0x69d450a221140500a00e829c820554185905520] ++
+    (Fall.S085.C037.current ++
+    ([0x69d450a220140500a00e829c820554195905520] ++
+    (Fall.S085.C039.current ++
+    ([0x69d4502220140500a40e829c0a0d54155845420] ++
+    ([0x69d4502220140500a40e829c020d54155845520] ++
+    ([0x69d4502220140500a40e829c820d54155805520] ++
+    (Fall.S085.C043.current ++
+    ([0x69d450a221140500a00e829caa050c185102a90] ++
+    (Fall.S085.C045.current ++
+    ([0x69d450a220140500a00e829caa050c195102a90] ++
+    (Fall.S085.C047.current ++
+    ([0x69d450a221140520a00e829c0a0d0c454202a90] ++
+    (Fall.S085.C049.current ++
+    ([0x69d450a220140500a00e829caa052c194102a90] ++
+    ([0x69d450a220140500a00e829caa0528194102b90] ++
+    (Fall.S085.C052.current ++
+    ([0x69d450a221140500a00e829c0a0d2c454202a90] ++
+    ([0x69d450a221140500a00e829c0a0d28454202b90] ++
+    (Fall.S085.C055.current ++
+    ([0x69d450a221140500a00e829c820d2c055202a90] ++
+    ([0x69d450a221140500a00e829c820d28055202b90] ++
+    ([0x69d450a221140500a00e829c820d20055202f90] ++
+    (Fall.S085.C059.current ++
+    ([0x69d450a221140500a00e829caa0d2802a802198] ++
+    ([0x69d450a221140500a00e829caa0d2002a802598] ++
+    (Fall.S085.C062.current ++
+    ([0x69d450a220140500a00e829c820da0055202f90] ++
+    (Fall.S085.C064.current ++
+    ([0x69d450a220140500a00e829caa0da002a802598] ++
+    (Fall.S085.C066.current ++
+    ([0x69d450a220140500a00e829caa0da002b802518] ++
+    (Fall.S085.C068.current ++
+    ([0x69d450a220140500a00e829caa0da002d100b88] ++
+    ([0x69d450a220140500a00e829caa0da002c100f88] ++
+    (Fall.S085.C071.current ++
+    ([0x69d450a220140500a00e829caa0d8003c100f88] ++
+    (Fall.S085.C073.current ++
+    ([0x69d470a221140500a00e829c820154125905520] ++
+    (Fall.S085.C075.current ++
+    ([0x69d470a220140500a00e829c0a0154135945420] ++
+    (Fall.S085.C077.current ++
+    ([0x69d470a220140500a00e829c820154135905520] ++
+    (Fall.S085.C079.current ++
+    ([0x69d4702220140500a00e829c820954155905520] ++
+    (Fall.S085.C081.current ++
+    ([0x69d4702220140500a00e829caa0954150901588] ++
+    (Fall.S085.C083.current ++
+    ([0x69d4702220140500a40e829c0a0954155845420] ++
+    (Fall.S085.C085.current ++
+    ([0x69d4702220140500a40e829c820954155805520] ++
+    (Fall.S085.C087.current ++
+    ([0x69d470a220140500a00e829c0a015c135145420] ++
+    (Fall.S085.C089.current ++
+    ([0x69d470a220140500a00e829c0a09e0454200f90] ++
+    (Fall.S085.C091.current ++
+    ([0x69d470a220140500a00e829c0a09d0454201790] ++
+    (Fall.S085.C093.current ++
+    ([0x69d470a220140500a00e829c8209e0055200f90] ++
+    (Fall.S085.C095.current ++
+    ([0x69d4702320140500a00e829c0a0a54454205590] ++
+    (Fall.S085.C097.current ++
+    ([0x4990502221140520a40e829d022d54554045520] ++
+    ([0x4990502221140520a40e829d822d54554005520] ++
+    (Fall.S085.C100.current ++
+    ([0x4990502220140520a40e82952a2d5455504d020] ++
+    (Fall.S085.C102.current ++
+    ([0x4994502220140520a40e82952a2d5415504d020] ++
+    ([0x4994502220140520a40e82950a2d5415504d420] ++
+    ([0x4994502220140520a40e829d022d54155045520] ++
+    (Fall.S085.C106.current ++
+    ([0x4994502220140500a40e82952a2d5415584d020] ++
+    ([0x4994502220140500a40e82950a2d5415584d420] ++
+    (Fall.S085.C109.current ++
+    ([0x4994502220140500a40e829d0a2d54155845420] ++
+    ([0x4994502220140500a40e829d022d54155845520] ++
+    ([0x4994502220140500a40e829d822d54155805520] ++
+    (Fall.S085.C113.current ++
+    ([0x499450a221140520a00e82952a2d0c4d0202a90] ++
+    (Fall.S085.C115.current ++
+    ([0x499450a221140520a00e82950a2d084d4202b90] ++
+    (Fall.S085.C117.current ++
+    ([0x499450a221140520a00e82950a2d0c4d4202a90] ++
+    ([0x499450a221140520a00e82950a2c0c4d420aa90] ++
+    Fall.S085.C120.current)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))) := by decide +kernel
+
+theorem completed : Done Whole.census Forest.Seg.S085.todo :=
+  (congrArg (Done Whole.census) residual).mpr
+    (app Fall.S085.C000.done
+    (app Heavy.R174087.done
+    (app Fall.S085.C002.done
+    (app Heavy.R174091.done
+    (app Heavy.R174092.done
+    (app Fall.S085.C005.done
+    (app Heavy.R174133.done
+    (app Fall.S085.C007.done
+    (app Heavy.R174135.done
+    (app Fall.S085.C009.done
+    (app Heavy.R174413.done
+    (app Heavy.R174414.done
+    (app Fall.S085.C012.done
+    (app Heavy.R174442.done
+    (app Fall.S085.C014.done
+    (app Heavy.R174451.done
+    (app Fall.S085.C016.done
+    (app Heavy.R174470.done
+    (app Fall.S085.C018.done
+    (app Heavy.R174482.done
+    (app Fall.S085.C020.done
+    (app Heavy.R174572.done
+    (app Fall.S085.C022.done
+    (app Heavy.R174830.done
+    (app Fall.S085.C024.done
+    (app Heavy.R174861.done
+    (app Fall.S085.C026.done
+    (app Heavy.R174915.done
+    (app Fall.S085.C028.done
+    (app Heavy.R174932.done
+    (app Fall.S085.C030.done
+    (app Heavy.R174944.done
+    (app Heavy.R174945.done
+    (app Fall.S085.C033.done
+    (app Heavy.R174971.done
+    (app Heavy.R174972.done
+    (app Heavy.R174973.done
+    (app Fall.S085.C037.done
+    (app Heavy.R174977.done
+    (app Fall.S085.C039.done
+    (app Heavy.R174986.done
+    (app Heavy.R174987.done
+    (app Heavy.R174988.done
+    (app Fall.S085.C043.done
+    (app Heavy.R175022.done
+    (app Fall.S085.C045.done
+    (app Heavy.R175033.done
+    (app Fall.S085.C047.done
+    (app Heavy.R175083.done
+    (app Fall.S085.C049.done
+    (app Heavy.R175115.done
+    (app Heavy.R175116.done
+    (app Fall.S085.C052.done
+    (app Heavy.R175143.done
+    (app Heavy.R175144.done
+    (app Fall.S085.C055.done
+    (app Heavy.R175153.done
+    (app Heavy.R175154.done
+    (app Heavy.R175155.done
+    (app Fall.S085.C059.done
+    (app Heavy.R175160.done
+    (app Heavy.R175161.done
+    (app Fall.S085.C062.done
+    (app Heavy.R175218.done
+    (app Fall.S085.C064.done
+    (app Heavy.R175226.done
+    (app Fall.S085.C066.done
+    (app Heavy.R175232.done
+    (app Fall.S085.C068.done
+    (app Heavy.R175239.done
+    (app Heavy.R175240.done
+    (app Fall.S085.C071.done
+    (app Heavy.R175244.done
+    (app Fall.S085.C073.done
+    (app Heavy.R175290.done
+    (app Fall.S085.C075.done
+    (app Heavy.R175293.done
+    (app Fall.S085.C077.done
+    (app Heavy.R175295.done
+    (app Fall.S085.C079.done
+    (app Heavy.R175314.done
+    (app Fall.S085.C081.done
+    (app Heavy.R175318.done
+    (app Fall.S085.C083.done
+    (app Heavy.R175323.done
+    (app Fall.S085.C085.done
+    (app Heavy.R175325.done
+    (app Fall.S085.C087.done
+    (app Heavy.R175368.done
+    (app Fall.S085.C089.done
+    (app Heavy.R175533.done
+    (app Fall.S085.C091.done
+    (app Heavy.R175535.done
+    (app Fall.S085.C093.done
+    (app Heavy.R175546.done
+    (app Fall.S085.C095.done
+    (app Heavy.R175716.done
+    (app Fall.S085.C097.done
+    (app Heavy.R175988.done
+    (app Heavy.R175989.done
+    (app Fall.S085.C100.done
+    (app Heavy.R175994.done
+    (app Fall.S085.C102.done
+    (app Heavy.R176009.done
+    (app Heavy.R176010.done
+    (app Heavy.R176012.done
+    (app Fall.S085.C106.done
+    (app Heavy.R176015.done
+    (app Heavy.R176016.done
+    (app Fall.S085.C109.done
+    (app Heavy.R176018.done
+    (app Heavy.R176019.done
+    (app Heavy.R176020.done
+    (app Fall.S085.C113.done
+    (app Heavy.R176109.done
+    (app Fall.S085.C115.done
+    (app Heavy.R176114.done
+    (app Fall.S085.C117.done
+    (app Heavy.R176116.done
+    (app Heavy.R176117.done
+    Fall.S085.C120.done))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+
+#print axioms completed
+end Thomson18.Deletion.Images.Final.S085

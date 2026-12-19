@@ -1,0 +1,170 @@
+import T18.DeleteJoin
+import T18.DeleteSeg.S150
+import T18.DeleteFall.S150.C000
+import T18.DeleteHeavy.S150.R308564
+import T18.DeleteFall.S150.C002
+import T18.DeleteHeavy.S150.R308650
+import T18.DeleteHeavy.S150.R308651
+import T18.DeleteFall.S150.C005
+import T18.DeleteHeavy.S150.R308653
+import T18.DeleteFall.S150.C007
+import T18.DeleteHeavy.S150.R308662
+import T18.DeleteHeavy.S150.R308663
+import T18.DeleteFall.S150.C010
+import T18.DeleteHeavy.S150.R308710
+import T18.DeleteHeavy.S150.R308711
+import T18.DeleteFall.S150.C013
+import T18.DeleteHeavy.S150.R308823
+import T18.DeleteHeavy.S150.R308831
+import T18.DeleteFall.S150.C016
+import T18.DeleteHeavy.S150.R308855
+import T18.DeleteHeavy.S150.R308856
+import T18.DeleteHeavy.S150.R308857
+import T18.DeleteHeavy.S150.R308858
+import T18.DeleteHeavy.S150.R308860
+import T18.DeleteFall.S150.C022
+import T18.DeleteHeavy.S150.R308862
+import T18.DeleteFall.S150.C024
+import T18.DeleteHeavy.S150.R308866
+import T18.DeleteFall.S150.C026
+import T18.DeleteHeavy.S150.R308879
+import T18.DeleteFall.S150.C028
+import T18.DeleteHeavy.S150.R308891
+import T18.DeleteHeavy.S150.R308892
+import T18.DeleteFall.S150.C031
+import T18.DeleteHeavy.S150.R308897
+import T18.DeleteFall.S150.C033
+import T18.DeleteHeavy.S150.R308899
+import T18.DeleteFall.S150.C035
+import T18.DeleteHeavy.S150.R309072
+import T18.DeleteFall.S150.C037
+import T18.DeleteHeavy.S150.R309074
+import T18.DeleteHeavy.S150.R309075
+import T18.DeleteFall.S150.C040
+import T18.DeleteHeavy.S150.R309078
+import T18.DeleteFall.S150.C042
+import T18.DeleteHeavy.S150.R309082
+import T18.DeleteFall.S150.C044
+import T18.DeleteHeavy.S150.R309097
+import T18.DeleteHeavy.S150.R309098
+import T18.DeleteHeavy.S150.R309100
+import T18.DeleteFall.S150.C048
+import T18.DeleteHeavy.S150.R309128
+import T18.DeleteFall.S150.C050
+
+/-! The deferred roots of forest segment 150 are solved: 51 pieces in discovery order. -/
+noncomputable section
+namespace Thomson18.Deletion.Images.Final.S150
+set_option Elab.async false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+theorem residual : Forest.Seg.S150.todo =
+    (Fall.S150.C000.current ++
+    ([0x69dc50a021100500a0aa00f4aa51041ac000f48] ++
+    (Fall.S150.C002.current ++
+    ([0x491c10a120108500a8aa00f4aa37045a8011740] ++
+    ([0x491c10a120100500a8aa00f4aa37045a8011f40] ++
+    (Fall.S150.C005.current ++
+    ([0x491c10a121100500a8aa00f4aa37045a8010f40] ++
+    (Fall.S150.C007.current ++
+    ([0x491c10a020108500a8aa00f4aa37045aa011740] ++
+    ([0x491c10a021108500a8aa00f4aa37045aa010740] ++
+    (Fall.S150.C010.current ++
+    ([0x495c30a020100500a8aa00f4aa370413e000748] ++
+    ([0x495c30a020100500a8aa00f4aa370413a001748] ++
+    (Fall.S150.C013.current ++
+    ([0x495c70a120100500a8aa00f4aa370000f411c08] ++
+    ([0x495c70a120100500a8aa00f4aa370011e000748] ++
+    (Fall.S150.C016.current ++
+    ([0x699c502120108500a8aa00f4aa2d40156000748] ++
+    ([0x699c502120100500a8aa00f4aa2d4015a401548] ++
+    ([0x699c502120100500a8aa00f4aa2d4015e000748] ++
+    ([0x699c502120100500a8aa00f4aa2d4015c000f48] ++
+    ([0x699c50a120100500a8aa00f4aa2d40017411a08] ++
+    (Fall.S150.C022.current ++
+    ([0x699c50a120108500a8aa00f4822d40117405520] ++
+    (Fall.S150.C024.current ++
+    ([0x699c50a121100500a8aa00f4aa2d40007410e08] ++
+    (Fall.S150.C026.current ++
+    ([0x6998502020108500a8aa40f4aa2d50541405508] ++
+    (Fall.S150.C028.current ++
+    ([0x699c502020108500a8aa40f4aa2d50150401548] ++
+    ([0x699c502020108500a8aa00f4aa2d50152401548] ++
+    (Fall.S150.C031.current ++
+    ([0x699c50a020108500a8aa00f4822d50117405520] ++
+    (Fall.S150.C033.current ++
+    ([0x699c50a021108500a8aa00f4822d50107405520] ++
+    (Fall.S150.C035.current ++
+    ([0x69dc70a020100500a8aa00f48209e0055200f50] ++
+    (Fall.S150.C037.current ++
+    ([0x69dc70a020100500a8aa00f48209f0055200750] ++
+    ([0x69dc70a020100500a8aa00f48209d0055201750] ++
+    (Fall.S150.C040.current ++
+    ([0x69dc70a020100500a8aa00f4aa09c000f401c18] ++
+    (Fall.S150.C042.current ++
+    ([0x69dc70a020100500a8aa00f4aa09d0007401618] ++
+    (Fall.S150.C044.current ++
+    ([0x69dc702020100500a8aa00f4aa0bc0017401a18] ++
+    ([0x69dc702020100500a8aa00f4aa0bd0016100748] ++
+    ([0x69dc702020100500a8aa00f4aa0bc001e100748] ++
+    (Fall.S150.C048.current ++
+    ([0x69dc70a120100500a88200f4aa08f002ac00750] ++
+    Fall.S150.C050.current)))))))))))))))))))))))))))))))))))))))))))))))))) := by decide +kernel
+
+theorem completed : Done Whole.census Forest.Seg.S150.todo :=
+  (congrArg (Done Whole.census) residual).mpr
+    (app Fall.S150.C000.done
+    (app Heavy.R308564.done
+    (app Fall.S150.C002.done
+    (app Heavy.R308650.done
+    (app Heavy.R308651.done
+    (app Fall.S150.C005.done
+    (app Heavy.R308653.done
+    (app Fall.S150.C007.done
+    (app Heavy.R308662.done
+    (app Heavy.R308663.done
+    (app Fall.S150.C010.done
+    (app Heavy.R308710.done
+    (app Heavy.R308711.done
+    (app Fall.S150.C013.done
+    (app Heavy.R308823.done
+    (app Heavy.R308831.done
+    (app Fall.S150.C016.done
+    (app Heavy.R308855.done
+    (app Heavy.R308856.done
+    (app Heavy.R308857.done
+    (app Heavy.R308858.done
+    (app Heavy.R308860.done
+    (app Fall.S150.C022.done
+    (app Heavy.R308862.done
+    (app Fall.S150.C024.done
+    (app Heavy.R308866.done
+    (app Fall.S150.C026.done
+    (app Heavy.R308879.done
+    (app Fall.S150.C028.done
+    (app Heavy.R308891.done
+    (app Heavy.R308892.done
+    (app Fall.S150.C031.done
+    (app Heavy.R308897.done
+    (app Fall.S150.C033.done
+    (app Heavy.R308899.done
+    (app Fall.S150.C035.done
+    (app Heavy.R309072.done
+    (app Fall.S150.C037.done
+    (app Heavy.R309074.done
+    (app Heavy.R309075.done
+    (app Fall.S150.C040.done
+    (app Heavy.R309078.done
+    (app Fall.S150.C042.done
+    (app Heavy.R309082.done
+    (app Fall.S150.C044.done
+    (app Heavy.R309097.done
+    (app Heavy.R309098.done
+    (app Heavy.R309100.done
+    (app Fall.S150.C048.done
+    (app Heavy.R309128.done
+    Fall.S150.C050.done))))))))))))))))))))))))))))))))))))))))))))))))))
+
+#print axioms completed
+end Thomson18.Deletion.Images.Final.S150

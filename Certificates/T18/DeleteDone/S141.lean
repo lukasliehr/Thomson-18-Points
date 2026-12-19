@@ -1,0 +1,170 @@
+import T18.DeleteJoin
+import T18.DeleteSeg.S141
+import T18.DeleteFall.S141.C000
+import T18.DeleteHeavy.S141.R289731
+import T18.DeleteFall.S141.C002
+import T18.DeleteHeavy.S141.R289883
+import T18.DeleteFall.S141.C004
+import T18.DeleteHeavy.S141.R289907
+import T18.DeleteFall.S141.C006
+import T18.DeleteHeavy.S141.R289909
+import T18.DeleteFall.S141.C008
+import T18.DeleteHeavy.S141.R289920
+import T18.DeleteFall.S141.C010
+import T18.DeleteHeavy.S141.R289942
+import T18.DeleteFall.S141.C012
+import T18.DeleteHeavy.S141.R290026
+import T18.DeleteFall.S141.C014
+import T18.DeleteHeavy.S141.R290032
+import T18.DeleteFall.S141.C016
+import T18.DeleteHeavy.S141.R290037
+import T18.DeleteFall.S141.C018
+import T18.DeleteHeavy.S141.R290047
+import T18.DeleteFall.S141.C020
+import T18.DeleteHeavy.S141.R290222
+import T18.DeleteFall.S141.C022
+import T18.DeleteHeavy.S141.R290228
+import T18.DeleteFall.S141.C024
+import T18.DeleteHeavy.S141.R290231
+import T18.DeleteHeavy.S141.R290232
+import T18.DeleteFall.S141.C027
+import T18.DeleteHeavy.S141.R290235
+import T18.DeleteFall.S141.C029
+import T18.DeleteHeavy.S141.R290237
+import T18.DeleteFall.S141.C031
+import T18.DeleteHeavy.S141.R290245
+import T18.DeleteFall.S141.C033
+import T18.DeleteHeavy.S141.R290251
+import T18.DeleteHeavy.S141.R290252
+import T18.DeleteHeavy.S141.R290255
+import T18.DeleteFall.S141.C037
+import T18.DeleteHeavy.S141.R290267
+import T18.DeleteFall.S141.C039
+import T18.DeleteHeavy.S141.R290314
+import T18.DeleteHeavy.S141.R290315
+import T18.DeleteFall.S141.C042
+import T18.DeleteHeavy.S141.R290513
+import T18.DeleteFall.S141.C044
+import T18.DeleteHeavy.S141.R290530
+import T18.DeleteFall.S141.C046
+import T18.DeleteHeavy.S141.R290658
+import T18.DeleteFall.S141.C048
+import T18.DeleteHeavy.S141.R290704
+import T18.DeleteFall.S141.C050
+
+/-! The deferred roots of forest segment 141 are solved: 51 pieces in discovery order. -/
+noncomputable section
+namespace Thomson18.Deletion.Images.Final.S141
+set_option Elab.async false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+theorem residual : Forest.Seg.S141.todo =
+    (Fall.S141.C000.current ++
+    ([0x491c11a023150540a00d3a0b0812520a5202b88] ++
+    (Fall.S141.C002.current ++
+    ([0x495c11a022150540a00dba805808a11a0300fa0] ++
+    (Fall.S141.C004.current ++
+    ([0x495c11a022150540a00d9281480ca14a8402fa0] ++
+    (Fall.S141.C006.current ++
+    ([0x495c11a022150540a00d9281580ca14a8400fa0] ++
+    (Fall.S141.C008.current ++
+    ([0x495c11a022150540a00dba81480ca102d200b88] ++
+    (Fall.S141.C010.current ++
+    ([0x495c11a022150540a00d92834808a14a8402fa0] ++
+    (Fall.S141.C012.current ++
+    ([0x495c11a023150540a00c92834a2542440502ba0] ++
+    (Fall.S141.C014.current ++
+    ([0x495c11a023150540a00d02034a254264a402ba0] ++
+    (Fall.S141.C016.current ++
+    ([0x495c11a023150540a00d12034a254224a402ba0] ++
+    (Fall.S141.C018.current ++
+    ([0x495c11a023150540a00d928348254202d200b88] ++
+    (Fall.S141.C020.current ++
+    ([0x495c11a022150540a00c9283782542440500fa0] ++
+    (Fall.S141.C022.current ++
+    ([0x495c11a022150540a00d928360254202b803528] ++
+    (Fall.S141.C024.current ++
+    ([0x495c11a022150540a00d928368254202d200b88] ++
+    ([0x495c11a022150540a00d928368254202c200f88] ++
+    (Fall.S141.C027.current ++
+    ([0x495c11a022150540a00d928360254203c200f88] ++
+    (Fall.S141.C029.current ++
+    ([0x495c11a022150540a00d928360254203e200788] ++
+    (Fall.S141.C031.current ++
+    ([0x495c11a022150540a00d928370254200f801c28] ++
+    (Fall.S141.C033.current ++
+    ([0x495c11a022150540a00d3a0368125202b802528] ++
+    ([0x495c11a022150540a00d3a0360125202b803528] ++
+    ([0x495c11a022150540a00d3a0368125202d200b88] ++
+    (Fall.S141.C037.current ++
+    ([0x495c11a022150540a00d3a0370125200f801c28] ++
+    (Fall.S141.C039.current ++
+    ([0x495c11a022150540a00dba83600168034300b90] ++
+    ([0x495c11a022150540a00dba83600160034300f90] ++
+    (Fall.S141.C042.current ++
+    ([0x495c21a022150540a00d92805f09a11a8048848] ++
+    (Fall.S141.C044.current ++
+    ([0x495c31a022150540a00d92805809a14a8400fa0] ++
+    (Fall.S141.C046.current ++
+    ([0x495c212022150540a00db280780b811a8400fa0] ++
+    (Fall.S141.C048.current ++
+    ([0x495c31a022150540a00d380278135200b800d28] ++
+    Fall.S141.C050.current)))))))))))))))))))))))))))))))))))))))))))))))))) := by decide +kernel
+
+theorem completed : Done Whole.census Forest.Seg.S141.todo :=
+  (congrArg (Done Whole.census) residual).mpr
+    (app Fall.S141.C000.done
+    (app Heavy.R289731.done
+    (app Fall.S141.C002.done
+    (app Heavy.R289883.done
+    (app Fall.S141.C004.done
+    (app Heavy.R289907.done
+    (app Fall.S141.C006.done
+    (app Heavy.R289909.done
+    (app Fall.S141.C008.done
+    (app Heavy.R289920.done
+    (app Fall.S141.C010.done
+    (app Heavy.R289942.done
+    (app Fall.S141.C012.done
+    (app Heavy.R290026.done
+    (app Fall.S141.C014.done
+    (app Heavy.R290032.done
+    (app Fall.S141.C016.done
+    (app Heavy.R290037.done
+    (app Fall.S141.C018.done
+    (app Heavy.R290047.done
+    (app Fall.S141.C020.done
+    (app Heavy.R290222.done
+    (app Fall.S141.C022.done
+    (app Heavy.R290228.done
+    (app Fall.S141.C024.done
+    (app Heavy.R290231.done
+    (app Heavy.R290232.done
+    (app Fall.S141.C027.done
+    (app Heavy.R290235.done
+    (app Fall.S141.C029.done
+    (app Heavy.R290237.done
+    (app Fall.S141.C031.done
+    (app Heavy.R290245.done
+    (app Fall.S141.C033.done
+    (app Heavy.R290251.done
+    (app Heavy.R290252.done
+    (app Heavy.R290255.done
+    (app Fall.S141.C037.done
+    (app Heavy.R290267.done
+    (app Fall.S141.C039.done
+    (app Heavy.R290314.done
+    (app Heavy.R290315.done
+    (app Fall.S141.C042.done
+    (app Heavy.R290513.done
+    (app Fall.S141.C044.done
+    (app Heavy.R290530.done
+    (app Fall.S141.C046.done
+    (app Heavy.R290658.done
+    (app Fall.S141.C048.done
+    (app Heavy.R290704.done
+    Fall.S141.C050.done))))))))))))))))))))))))))))))))))))))))))))))))))
+
+#print axioms completed
+end Thomson18.Deletion.Images.Final.S141
